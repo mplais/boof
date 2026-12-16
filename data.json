@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-16T18:05:51.979Z",
+ "updated": "2026-12-16T20:04:42.789Z",
  "byes": [
   {
    "seed": 11,
@@ -157,7 +157,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 104.16,
+     "proj": 113.44,
      "result": "",
      "players": [
       {
@@ -267,6 +267,18 @@
        "pts": 0,
        "proj": 9.65,
        "inj": ""
+      },
+      {
+       "name": "Giants",
+       "pos": "DEF",
+       "slot": "DEF",
+       "nfl": "NYG",
+       "game": "Sun 10:00 AM vs Cle",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": null,
+       "inj": ""
       }
      ]
     }
@@ -283,7 +295,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 106.36,
+     "proj": 97.26,
      "result": "",
      "players": [
       {
@@ -311,15 +323,15 @@
        "inj": ""
       },
       {
-       "name": "B. Allen",
+       "name": "S. Tucker",
        "pos": "RB",
        "slot": "RB",
-       "nfl": "NYJ",
-       "game": "Sun 1:05 PM @ Ari",
+       "nfl": "TB",
+       "game": "Sun 10:00 AM vs No",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.18,
+       "proj": null,
        "inj": ""
       },
       {
@@ -371,15 +383,15 @@
        "inj": ""
       },
       {
-       "name": "A. Jones Sr.",
+       "name": "B. Allen",
        "pos": "RB",
        "slot": "W/R/T",
-       "nfl": "MIN",
-       "game": "Sun 5:20 PM vs Det",
+       "nfl": "NYJ",
+       "game": "Sun 1:05 PM @ Ari",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.1,
+       "proj": 9.18,
        "inj": ""
       },
       {
@@ -413,7 +425,7 @@
      "team": "draft capital god.plus",
      "realName": "Davis",
      "points": 0,
-     "proj": 127.86,
+     "proj": 127.9,
      "result": "",
      "players": [
       {
