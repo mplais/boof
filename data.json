@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-16T16:10:06.873Z",
+ "updated": "2026-12-16T18:05:51.979Z",
  "byes": [
   {
    "seed": 11,
@@ -124,7 +124,7 @@
        "stats": "",
        "pts": 0,
        "proj": 8.5,
-       "inj": "D"
+       "inj": "Q"
       },
       {
        "name": "K. Fairbairn",
@@ -157,7 +157,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 104.07,
+     "proj": 104.16,
      "result": "",
      "players": [
       {
@@ -283,7 +283,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 113.56,
+     "proj": 106.36,
      "result": "",
      "players": [
       {
@@ -395,15 +395,15 @@
        "inj": ""
       },
       {
-       "name": "Bills",
+       "name": "Commanders",
        "pos": "DEF",
        "slot": "DEF",
-       "nfl": "BUF",
-       "game": "Sat 5:20 PM vs Chi",
+       "nfl": "WAS",
+       "game": "Sun 10:00 AM vs Atl",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 7.2,
+       "proj": null,
        "inj": ""
       }
      ]
@@ -413,7 +413,7 @@
      "team": "draft capital god.plus",
      "realName": "Davis",
      "points": 0,
-     "proj": 127.85,
+     "proj": 127.86,
      "result": "",
      "players": [
       {
