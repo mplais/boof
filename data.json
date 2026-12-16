@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-16T20:04:42.789Z",
+ "updated": "2026-12-16T22:02:58.123Z",
  "byes": [
   {
    "seed": 11,
@@ -112,7 +112,7 @@
        "stats": "",
        "pts": 0,
        "proj": 6.44,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "O. Gordon II",
@@ -157,7 +157,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 113.44,
+     "proj": 113.46,
      "result": "",
      "players": [
       {
@@ -425,7 +425,7 @@
      "team": "draft capital god.plus",
      "realName": "Davis",
      "points": 0,
-     "proj": 127.9,
+     "proj": 123.32,
      "result": "",
      "players": [
       {
