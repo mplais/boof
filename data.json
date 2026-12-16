@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-16T02:03:22.694Z",
+ "updated": "2026-12-16T04:03:04.233Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 0,
-     "proj": 100.55,
+     "proj": 110.32,
      "result": "",
      "players": [
       {
@@ -91,15 +91,15 @@
        "inj": ""
       },
       {
-       "name": "X. Restrepo",
+       "name": "G. Pickens",
        "pos": "WR",
        "slot": "WR",
-       "nfl": "TEN",
-       "game": "Sun 10:00 AM vs Ind",
+       "nfl": "DAL",
+       "game": "Sun 1:25 PM @ Lar",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 6.54,
+       "proj": 12.31,
        "inj": ""
       },
       {
@@ -115,7 +115,7 @@
        "inj": ""
       },
       {
-       "name": "J. Wright",
+       "name": "O. Gordon II",
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "MIA",
@@ -123,8 +123,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 4.5,
-       "inj": ""
+       "proj": 8.5,
+       "inj": "D"
       },
       {
        "name": "K. Fairbairn",
@@ -157,7 +157,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 98.67,
+     "proj": 98.53,
      "result": "",
      "players": [
       {
@@ -425,7 +425,7 @@
      "team": "draft capital god.plus",
      "realName": "Davis",
      "points": 0,
-     "proj": 113.03,
+     "proj": 113.11,
      "result": "",
      "players": [
       {
