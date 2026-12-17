@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-16T22:02:58.123Z",
+ "updated": "2026-12-17T00:04:34.188Z",
  "byes": [
   {
    "seed": 11,
@@ -157,7 +157,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 113.46,
+     "proj": 113.48,
      "result": "",
      "players": [
       {
@@ -218,7 +218,7 @@
        "stats": "",
        "pts": 0,
        "proj": 16.52,
-       "inj": "Q"
+       "inj": ""
       },
       {
        "name": "J. Meyers",
@@ -404,7 +404,7 @@
        "stats": "",
        "pts": 0,
        "proj": 9.12,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "Commanders",
@@ -425,7 +425,7 @@
      "team": "draft capital god.plus",
      "realName": "Davis",
      "points": 0,
-     "proj": 123.32,
+     "proj": 123.31,
      "result": "",
      "players": [
       {
@@ -462,7 +462,7 @@
        "stats": "",
        "pts": 0,
        "proj": 15.9,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "T. McMillan",
