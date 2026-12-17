@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-17T18:03:37.585Z",
+ "updated": "2026-12-17T20:04:48.058Z",
  "byes": [
   {
    "seed": 11,
@@ -76,7 +76,7 @@
        "stats": "",
        "pts": 0,
        "proj": 15.28,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "M. Harrison Jr.",
@@ -157,7 +157,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 113.55,
+     "proj": 113.43,
      "result": "",
      "players": [
       {
@@ -425,7 +425,7 @@
      "team": "draft capital god.plus",
      "realName": "Davis",
      "points": 0,
-     "proj": 119.46,
+     "proj": 119.47,
      "result": "",
      "players": [
       {
