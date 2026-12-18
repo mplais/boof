@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-18T03:12:39.597Z",
+ "updated": "2026-12-18T03:18:29.819Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 0,
-     "proj": 111.35,
+     "proj": 111.31,
      "result": "",
      "players": [
       {
@@ -39,8 +39,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.49,
-       "proj0": 18.49,
+       "proj": 18.46,
+       "proj0": 18.46,
        "inj": ""
       },
       {
@@ -78,8 +78,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 15.32,
-       "proj0": 15.32,
+       "proj": 15.33,
+       "proj0": 15.33,
        "inj": ""
       },
       {
@@ -91,8 +91,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 6.13,
-       "proj0": 6.13,
+       "proj": 6.11,
+       "proj0": 6.11,
        "inj": ""
       },
       {
@@ -167,7 +167,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 113.72,
+     "proj": 113.44,
      "result": "",
      "players": [
       {
@@ -179,8 +179,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.82,
-       "proj0": 18.82,
+       "proj": 18.83,
+       "proj0": 18.83,
        "inj": ""
       },
       {
@@ -192,8 +192,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.18,
-       "proj0": 12.18,
+       "proj": 12.17,
+       "proj0": 12.17,
        "inj": "Q"
       },
       {
@@ -205,8 +205,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.15,
-       "proj0": 11.15,
+       "proj": 11.14,
+       "proj0": 11.14,
        "inj": ""
       },
       {
@@ -218,8 +218,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.2,
-       "proj0": 12.2,
+       "proj": 12.16,
+       "proj0": 12.16,
        "inj": ""
       },
       {
@@ -231,8 +231,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.6,
-       "proj0": 16.6,
+       "proj": 16.61,
+       "proj0": 16.61,
        "inj": ""
       },
       {
@@ -244,8 +244,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.18,
-       "proj0": 8.18,
+       "proj": 7.94,
+       "proj0": 7.94,
        "inj": ""
       },
       {
@@ -315,7 +315,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 120.07,
+     "proj": 120.01,
      "result": "",
      "players": [
       {
@@ -353,8 +353,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.97,
-       "proj0": 13.97,
+       "proj": 13.9,
+       "proj0": 13.9,
        "inj": ""
       },
       {
@@ -379,8 +379,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.73,
-       "proj0": 8.73,
+       "proj": 8.74,
+       "proj0": 8.74,
        "inj": ""
       },
       {
@@ -392,8 +392,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.83,
-       "proj0": 9.83,
+       "proj": 9.84,
+       "proj0": 9.84,
        "inj": ""
       },
       {
@@ -418,8 +418,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.59,
-       "proj0": 9.59,
+       "proj": 9.58,
+       "proj0": 9.58,
        "inj": ""
       },
       {
@@ -455,7 +455,7 @@
      "team": "draft capital god.plus",
      "realName": "Davis",
      "points": 4.7,
-     "proj": 121.25,
+     "proj": 121.1,
      "result": "",
      "players": [
       {
@@ -467,8 +467,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.97,
-       "proj0": 19.97,
+       "proj": 19.98,
+       "proj0": 19.98,
        "inj": ""
       },
       {
@@ -506,8 +506,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.54,
-       "proj0": 13.54,
+       "proj": 13.55,
+       "proj0": 13.55,
        "inj": ""
       },
       {
@@ -528,11 +528,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "SF",
-       "game": "11:10 - 3rd @ Lac",
+       "game": "8:45 - 3rd @ Lac",
        "pre": false,
        "stats": "4 Rush Yds, 2 Rec, 33 Rec Yds",
        "pts": 4.7,
-       "proj": 8.94,
+       "proj": 8.77,
        "proj0": 10.28,
        "inj": ""
       },
