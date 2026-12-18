@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-18T01:25:21.535Z",
+ "updated": "2026-12-18T01:30:20.809Z",
  "byes": [
   {
    "seed": 11,
@@ -493,7 +493,7 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "SF",
-       "game": "11:48 - 1st @ Lac",
+       "game": "10:36 - 1st @ Lac",
        "pre": false,
        "stats": "",
        "pts": 0,
