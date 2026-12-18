@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-18T02:34:52.940Z",
+ "updated": "2026-12-18T02:35:44.665Z",
  "byes": [
   {
    "seed": 11,
@@ -497,7 +497,7 @@
        "pre": false,
        "stats": "4 Rush Yds, 2 Rec, 33 Rec Yds",
        "pts": 4.7,
-       "proj": 10.18,
+       "proj": 10.03,
        "inj": ""
       },
       {
