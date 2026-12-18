@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-18T08:03:49.709Z",
+ "updated": "2026-12-18T20:03:50.842Z",
  "byes": [
   {
    "seed": 11,
@@ -119,7 +119,7 @@
        "pts": 0,
        "proj": 6.59,
        "proj0": 6.59,
-       "inj": "Q"
+       "inj": ""
       },
       {
        "name": "O. Gordon II",
