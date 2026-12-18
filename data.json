@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-18T00:03:41.201Z",
+ "updated": "2026-12-18T01:20:23.154Z",
  "byes": [
   {
    "seed": 11,
@@ -287,8 +287,8 @@
   {
    "week": 15,
    "game": 2,
-   "status": "Upcoming",
-   "kickoff": "Thu 5:15 PM",
+   "status": "Live",
+   "kickoff": "",
    "sides": [
     {
      "seed": 8,
@@ -493,8 +493,8 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "SF",
-       "game": "Thu 5:15 PM @ Lac",
-       "pre": true,
+       "game": "14:17 - 1st @ Lac",
+       "pre": false,
        "stats": "",
        "pts": 0,
        "proj": 10.14,
