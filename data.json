@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-18T03:07:54.018Z",
+ "updated": "2026-12-18T03:12:39.597Z",
  "byes": [
   {
    "seed": 11,
@@ -455,7 +455,7 @@
      "team": "draft capital god.plus",
      "realName": "Davis",
      "points": 4.7,
-     "proj": 121.56,
+     "proj": 121.25,
      "result": "",
      "players": [
       {
@@ -528,11 +528,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "SF",
-       "game": "11:33 - 3rd @ Lac",
+       "game": "11:10 - 3rd @ Lac",
        "pre": false,
        "stats": "4 Rush Yds, 2 Rec, 33 Rec Yds",
        "pts": 4.7,
-       "proj": 9.25,
+       "proj": 8.94,
        "proj0": 10.28,
        "inj": ""
       },
