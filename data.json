@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-19T06:02:06.987Z",
+ "updated": "2026-12-19T10:03:42.343Z",
  "byes": [
   {
    "seed": 11,
@@ -315,7 +315,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 121.21,
+     "proj": 111.59,
      "result": "",
      "players": [
       {
@@ -423,16 +423,16 @@
        "inj": ""
       },
       {
-       "name": "T. Smack",
+       "name": "B. Aubrey",
        "pos": "K",
        "slot": "K",
-       "nfl": "GB",
-       "game": "Sun 10:00 AM vs Mia",
+       "nfl": "DAL",
+       "game": "Sun 1:25 PM @ Lar",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.62,
-       "proj0": 9.62,
+       "proj": null,
+       "proj0": null,
        "inj": ""
       },
       {
