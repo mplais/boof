@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-19T23:14:15.382Z",
+ "updated": "2026-12-19T23:34:35.503Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 8,
-     "proj": 109.92,
+     "proj": 109.8,
      "result": "",
      "players": [
       {
@@ -104,8 +104,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.3,
-       "proj0": 12.3,
+       "proj": 12.28,
+       "proj0": 12.28,
        "inj": ""
       },
       {
@@ -152,11 +152,11 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "SEA",
-       "game": "Halftime @ Phi",
+       "game": "10:48 - 3rd @ Phi",
        "pre": false,
        "stats": "3 Sack, 1 4 Down Stops, 3 TFL",
        "pts": 8,
-       "proj": 8.61,
+       "proj": 8.51,
        "proj0": 11.22,
        "inj": ""
       }
@@ -167,7 +167,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 112.49,
+     "proj": 112.46,
      "result": "",
      "players": [
       {
@@ -231,8 +231,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.81,
-       "proj0": 16.81,
+       "proj": 16.78,
+       "proj0": 16.78,
        "inj": ""
       },
       {
@@ -315,7 +315,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 120.62,
+     "proj": 120.56,
      "result": "",
      "players": [
       {
@@ -405,8 +405,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.44,
-       "proj0": 12.44,
+       "proj": 12.38,
+       "proj0": 12.38,
        "inj": ""
       },
       {
@@ -454,8 +454,8 @@
      "seed": 9,
      "team": "draft capital god.plus",
      "realName": "Davis",
-     "points": 10.6,
-     "proj": 115.5,
+     "points": 12.6,
+     "proj": 116.24,
      "result": "",
      "players": [
       {
@@ -467,8 +467,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.49,
-       "proj0": 19.49,
+       "proj": 19.48,
+       "proj0": 19.48,
        "inj": ""
       },
       {
@@ -554,11 +554,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "SEA",
-       "game": "Halftime @ Phi",
+       "game": "10:48 - 3rd @ Phi",
        "pre": false,
-       "stats": "31 Rush Yds",
-       "pts": 3.1,
-       "proj": 10.7,
+       "stats": "40 Rush Yds, 1 Rec, 7 Rec Yds",
+       "pts": 5.2,
+       "proj": 11.45,
        "proj0": 15.2,
        "inj": ""
       },
