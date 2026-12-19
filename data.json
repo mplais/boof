@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-19T22:54:21.661Z",
+ "updated": "2026-12-19T22:59:39.700Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 6,
-     "proj": 107.96,
+     "proj": 107.94,
      "result": "",
      "players": [
       {
@@ -152,11 +152,11 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "SEA",
-       "game": "2:00 - 2nd @ Phi",
+       "game": "1:21 - 2nd @ Phi",
        "pre": false,
        "stats": "2 Sack, 2 TFL",
        "pts": 6,
-       "proj": 6.65,
+       "proj": 6.63,
        "proj0": 11.22,
        "inj": ""
       }
@@ -455,7 +455,7 @@
      "team": "draft capital god.plus",
      "realName": "Davis",
      "points": 9.9,
-     "proj": 115.31,
+     "proj": 115.1,
      "result": "",
      "players": [
       {
@@ -554,11 +554,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "SEA",
-       "game": "2:00 - 2nd @ Phi",
+       "game": "1:21 - 2nd @ Phi",
        "pre": false,
        "stats": "24 Rush Yds",
        "pts": 2.4,
-       "proj": 10.51,
+       "proj": 10.3,
        "proj0": 15.2,
        "inj": ""
       },
