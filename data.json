@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T22:51:52.442Z",
+ "updated": "2026-12-20T22:56:53.496Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 93.9,
-     "proj": 115.44,
+     "proj": 115.33,
      "result": "",
      "players": [
       {
@@ -61,11 +61,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "LV",
-       "game": "0:29 - 2nd vs Den",
+       "game": "Halftime vs Den",
        "pre": false,
        "stats": "35 Rush Yds, 3 Rec, 79 Rec Yds, 1 Rec TD",
        "pts": 18.9,
-       "proj": 25.73,
+       "proj": 25.62,
        "proj0": 13.45,
        "inj": ""
       },
@@ -167,7 +167,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 66.44,
-     "proj": 100.66,
+     "proj": 100.59,
      "result": "",
      "players": [
       {
@@ -266,11 +266,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "LV",
-       "game": "0:29 - 2nd vs Den",
+       "game": "Halftime vs Den",
        "pre": false,
        "stats": "1 Rec, 2 Rec Yds, 1 Rec TD",
        "pts": 6.7,
-       "proj": 10.98,
+       "proj": 10.91,
        "proj0": 8.43,
        "inj": ""
       },
@@ -315,7 +315,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 98.3,
-     "proj": 122.23,
+     "proj": 122.2,
      "result": "",
      "players": [
       {
@@ -405,7 +405,7 @@
        "pre": false,
        "stats": "3 Rec, 52 Rec Yds",
        "pts": 6.7,
-       "proj": 12.58,
+       "proj": 12.57,
        "proj0": 12.72,
        "inj": ""
       },
@@ -418,7 +418,7 @@
        "pre": false,
        "stats": "18 Rush Yds, 2 Rec, 9 Rec Yds",
        "pts": 3.7,
-       "proj": 8.41,
+       "proj": 8.39,
        "proj0": 10.18,
        "inj": ""
       },
