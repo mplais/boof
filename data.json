@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T03:48:44.531Z",
+ "updated": "2026-12-20T03:54:07.844Z",
  "byes": [
   {
    "seed": 11,
@@ -166,8 +166,8 @@
      "seed": 10,
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
-     "points": 3.7,
-     "proj": 108.29,
+     "points": 4.7,
+     "proj": 109.2,
      "result": "",
      "players": [
       {
@@ -279,11 +279,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "BUF",
-       "game": "11:48 - 4th vs Chi",
+       "game": "11:14 - 4th vs Chi",
        "pre": false,
-       "stats": "37 Total FG Yds",
-       "pts": 3.7,
-       "proj": 5.6,
+       "stats": "1 PAT Made, 37 Total FG Yds",
+       "pts": 4.7,
+       "proj": 6.51,
        "proj0": 9.69,
        "inj": ""
       },
@@ -454,8 +454,8 @@
      "seed": 9,
      "team": "draft capital god.plus",
      "realName": "Davis",
-     "points": 24.8,
-     "proj": 112.58,
+     "points": 27,
+     "proj": 114.67,
      "result": "",
      "players": [
       {
@@ -515,11 +515,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "CHI",
-       "game": "11:48 - 4th @ Buf",
+       "game": "11:14 - 4th @ Buf",
        "pre": false,
-       "stats": "4 Rec, 81 Rec Yds",
-       "pts": 10.1,
-       "proj": 12.42,
+       "stats": "5 Rec, 98 Rec Yds",
+       "pts": 12.3,
+       "proj": 14.51,
        "proj0": 11.79,
        "inj": ""
       },
