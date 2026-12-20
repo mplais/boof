@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T23:51:57.406Z",
+ "updated": "2026-12-20T23:53:39.440Z",
  "byes": [
   {
    "seed": 11,
@@ -166,7 +166,7 @@
      "seed": 10,
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
-     "points": 74.1,
+     "points": 75.4,
      "proj": 93.72,
      "result": "",
      "players": [
@@ -268,8 +268,8 @@
        "nfl": "LV",
        "game": "12:39 - 4th vs Den",
        "pre": false,
-       "stats": "5 Rush Yds, 1 Rec, 2 Rec Yds, 1 Rec TD",
-       "pts": 7.2,
+       "stats": "5 Rush Yds, 2 Rec, 10 Rec Yds, 1 Rec TD",
+       "pts": 8.5,
        "proj": 8.89,
        "proj0": 8.43,
        "inj": ""
@@ -416,8 +416,8 @@
        "nfl": "NYJ",
        "game": "8:20 - 4th @ Ari",
        "pre": false,
-       "stats": "69 Rush Yds, 1 Rush TD, 3 Rec, 10 Rec Yds, 1 2PT",
-       "pts": 17.4,
+       "stats": "71 Rush Yds, 1 Rush TD, 3 Rec, 10 Rec Yds, 1 2PT",
+       "pts": 17.6,
        "proj": 18.69,
        "proj0": 10.18,
        "inj": ""
