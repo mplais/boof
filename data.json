@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T02:49:12.710Z",
+ "updated": "2026-12-20T02:53:31.111Z",
  "byes": [
   {
    "seed": 11,
@@ -279,7 +279,7 @@
        "pos": "K",
        "slot": "K",
        "nfl": "BUF",
-       "game": "0:04 - 2nd vs Chi",
+       "game": "Halftime vs Chi",
        "pre": false,
        "stats": "37 Total FG Yds",
        "pts": 3.7,
@@ -515,7 +515,7 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "CHI",
-       "game": "0:04 - 2nd @ Buf",
+       "game": "Halftime @ Buf",
        "pre": false,
        "stats": "3 Rec, 69 Rec Yds",
        "pts": 8.4,
