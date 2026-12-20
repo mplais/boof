@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T20:16:45.466Z",
+ "updated": "2026-12-20T20:20:29.880Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 37.04,
-     "proj": 88.77,
+     "proj": 87.78,
      "result": "",
      "players": [
       {
@@ -39,7 +39,7 @@
        "pre": false,
        "stats": "106 Pass Yds, 1 Int, 15 Rush Yds, 1 Fum Lost",
        "pts": 2.74,
-       "proj": 8.89,
+       "proj": 8.63,
        "proj0": 18.15,
        "inj": ""
       },
@@ -78,7 +78,7 @@
        "pre": false,
        "stats": "4 Rec, 44 Rec Yds",
        "pts": 6.4,
-       "proj": 10.38,
+       "proj": 10.02,
        "proj0": 15.93,
        "inj": ""
       },
@@ -91,7 +91,7 @@
        "pre": false,
        "stats": "3 Rec, 31 Rec Yds",
        "pts": 4.6,
-       "proj": 6.92,
+       "proj": 6.82,
        "proj0": 6.84,
        "inj": ""
       },
@@ -117,7 +117,7 @@
        "pre": false,
        "stats": "1 Rec, 7 Rec Yds, 1 Rec TD",
        "pts": 7.2,
-       "proj": 8.87,
+       "proj": 8.75,
        "proj0": 6.7,
        "inj": ""
       },
@@ -143,7 +143,7 @@
        "pre": false,
        "stats": "59 Total FG Yds",
        "pts": 5.9,
-       "proj": 9.26,
+       "proj": 9.11,
        "proj0": 9.9,
        "inj": ""
       },
@@ -166,8 +166,8 @@
      "seed": 10,
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
-     "points": 40.6,
-     "proj": 108.11,
+     "points": 41.2,
+     "proj": 107.91,
      "result": "",
      "players": [
       {
@@ -203,9 +203,9 @@
        "nfl": "NYG",
        "game": "15:00 - 4th vs Cle",
        "pre": false,
-       "stats": "30 Rush Yds, 1 Rush TD, 1 Rec, 5 Rec Yds",
-       "pts": 10,
-       "proj": 12.75,
+       "stats": "36 Rush Yds, 1 Rush TD, 1 Rec, 5 Rec Yds",
+       "pts": 10.6,
+       "proj": 12.95,
        "proj0": 11.02,
        "inj": ""
       },
@@ -218,7 +218,7 @@
        "pre": false,
        "stats": "3 Rec, 28 Rec Yds",
        "pts": 4.3,
-       "proj": 8.55,
+       "proj": 8.37,
        "proj0": 12.53,
        "inj": ""
       },
@@ -244,7 +244,7 @@
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 2.7,
+       "proj": 2.58,
        "proj0": 7.96,
        "inj": ""
       },
@@ -257,7 +257,7 @@
        "pre": false,
        "stats": "4 Rec, 32 Rec Yds",
        "pts": 5.2,
-       "proj": 7.22,
+       "proj": 7.12,
        "proj0": 7.17,
        "inj": ""
       },
@@ -314,8 +314,8 @@
      "seed": 8,
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
-     "points": 67.74,
-     "proj": 128.14,
+     "points": 73.64,
+     "proj": 132.34,
      "result": "",
      "players": [
       {
@@ -327,7 +327,7 @@
        "pre": false,
        "stats": "186 Pass Yds, 1 Pass TD, 47 Rush Yds, 1 Rush TD",
        "pts": 22.14,
-       "proj": 27.46,
+       "proj": 26.98,
        "proj0": 21.28,
        "inj": ""
       },
@@ -338,9 +338,9 @@
        "nfl": "IND",
        "game": "3:49 - 3rd @ Ten",
        "pre": false,
-       "stats": "14 Rush Yds, 2 Rec, -4 Rec Yds",
-       "pts": 2,
-       "proj": 6.78,
+       "stats": "14 Rush Yds, 4 Rec, 25 Rec Yds",
+       "pts": 5.9,
+       "proj": 10.27,
        "proj0": 15.24,
        "inj": ""
       },
@@ -353,7 +353,7 @@
        "pre": false,
        "stats": "65 Rush Yds, 2 Rush TD",
        "pts": 18.5,
-       "proj": 22.7,
+       "proj": 22.46,
        "proj0": 14.66,
        "inj": ""
       },
@@ -366,7 +366,7 @@
        "pre": false,
        "stats": "5 Rec, 74 Rec Yds",
        "pts": 9.9,
-       "proj": 12.63,
+       "proj": 12.42,
        "proj0": 10.91,
        "inj": ""
       },
@@ -392,7 +392,7 @@
        "pre": false,
        "stats": "1 Rec, 20 Rec Yds",
        "pts": 2.5,
-       "proj": 4.93,
+       "proj": 4.57,
        "proj0": 9.72,
        "inj": ""
       },
@@ -442,9 +442,9 @@
        "nfl": "WAS",
        "game": "15:00 - 4th vs Atl",
        "pre": false,
-       "stats": "1 Fum Rec, 1 TD, 2 4 Down Stops, 6 TFL, 1 3 And Outs",
-       "pts": 12.7,
-       "proj": 12.7,
+       "stats": "1 Int, 1 Fum Rec, 1 TD, 2 4 Down Stops, 6 TFL, 1 3 And Outs",
+       "pts": 14.7,
+       "proj": 14.7,
        "proj0": 9.05,
        "inj": ""
       }
@@ -454,8 +454,8 @@
      "seed": 9,
      "team": "draft capital god.plus",
      "realName": "Davis",
-     "points": 120.42,
-     "proj": 143.49,
+     "points": 124.92,
+     "proj": 139.92,
      "result": "",
      "players": [
       {
@@ -467,7 +467,7 @@
        "pre": false,
        "stats": "128 Pass Yds, 1 Pass TD, 1 Int, 15 Rush Yds",
        "pts": 9.62,
-       "proj": 14.59,
+       "proj": 14.21,
        "proj0": 19.86,
        "inj": ""
       },
@@ -480,7 +480,7 @@
        "pre": false,
        "stats": "87 Rush Yds, 2 Rush TD, 2 Rec, 7 Rec Yds",
        "pts": 22.4,
-       "proj": 28.9,
+       "proj": 28.33,
        "proj0": 18.65,
        "inj": ""
       },
@@ -491,9 +491,9 @@
        "nfl": "GB",
        "game": "15:00 - 4th vs Mia",
        "pre": false,
-       "stats": "52 Rush Yds, 1 Rec, 23 Rec Yds",
-       "pts": 8,
-       "proj": 12.12,
+       "stats": "57 Rush Yds, 1 Rush TD, 1 Rec, 23 Rec Yds",
+       "pts": 14.5,
+       "proj": 12.15,
        "proj0": 16.48,
        "inj": ""
       },
@@ -506,7 +506,7 @@
        "pre": false,
        "stats": "5 Rec, 171 Rec Yds, 2 Rec TD",
        "pts": 31.6,
-       "proj": 36.25,
+       "proj": 35.84,
        "proj0": 13.35,
        "inj": ""
       },
@@ -545,7 +545,7 @@
        "pre": false,
        "stats": "6 Rec, 50 Rec Yds, 1 Rec TD",
        "pts": 14,
-       "proj": 16.83,
+       "proj": 16.59,
        "proj0": 8.14,
        "inj": ""
       },
@@ -582,9 +582,9 @@
        "nfl": "TB",
        "game": "2:10 - 3rd vs No",
        "pre": false,
-       "stats": "1 Sack, 1 Int, 3 TFL",
-       "pts": 7.4,
-       "proj": 7.4,
+       "stats": "2 Sack, 1 Int, 4 TFL",
+       "pts": 5.4,
+       "proj": 5.4,
        "proj0": 9.75,
        "inj": ""
       }
