@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T23:02:00.773Z",
+ "updated": "2026-12-20T23:06:54.404Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 93.9,
-     "proj": 114.52,
+     "proj": 114.18,
      "result": "",
      "players": [
       {
@@ -100,11 +100,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "DAL",
-       "game": "11:49 - 3rd @ Lar",
+       "game": "9:32 - 3rd @ Lar",
        "pre": false,
        "stats": "2 Rec, 29 Rec Yds",
        "pts": 3.9,
-       "proj": 9.37,
+       "proj": 9.03,
        "proj0": 12.56,
        "inj": ""
       },
@@ -167,7 +167,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 67.76,
-     "proj": 99.62,
+     "proj": 98.66,
      "result": "",
      "players": [
       {
@@ -175,11 +175,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "LAR",
-       "game": "11:49 - 3rd vs Dal",
+       "game": "9:32 - 3rd vs Dal",
        "pre": false,
        "stats": "114 Pass Yds, -1 Rush Yds",
        "pts": 4.46,
-       "proj": 12.46,
+       "proj": 11.96,
        "proj0": 18.35,
        "inj": ""
       },
@@ -227,11 +227,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "DAL",
-       "game": "11:49 - 3rd @ Lar",
+       "game": "9:32 - 3rd @ Lar",
        "pre": false,
        "stats": "1 Rec, 12 Rec Yds",
        "pts": 1.7,
-       "proj": 9.19,
+       "proj": 8.73,
        "proj0": 17.19,
        "inj": ""
       },
@@ -315,7 +315,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 98.9,
-     "proj": 121.45,
+     "proj": 120.14,
      "result": "",
      "players": [
       {
@@ -401,11 +401,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "ARI",
-       "game": "11:32 - 3rd vs Nyj",
+       "game": "8:46 - 3rd vs Nyj",
        "pre": false,
        "stats": "3 Rec, 52 Rec Yds",
        "pts": 6.7,
-       "proj": 12.15,
+       "proj": 11.57,
        "proj0": 12.72,
        "inj": ""
       },
@@ -414,11 +414,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "NYJ",
-       "game": "11:32 - 3rd @ Ari",
+       "game": "8:46 - 3rd @ Ari",
        "pre": false,
        "stats": "18 Rush Yds, 3 Rec, 10 Rec Yds",
        "pts": 4.3,
-       "proj": 8.66,
+       "proj": 8.19,
        "proj0": 10.18,
        "inj": ""
       },
@@ -427,11 +427,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "DAL",
-       "game": "11:49 - 3rd @ Lar",
+       "game": "9:32 - 3rd @ Lar",
        "pre": false,
        "stats": "1 PAT Made",
        "pts": 1,
-       "proj": 5.09,
+       "proj": 4.83,
        "proj0": 9.38,
        "inj": ""
       },
