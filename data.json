@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T21:27:21.930Z",
+ "updated": "2026-12-20T21:30:27.838Z",
  "byes": [
   {
    "seed": 11,
@@ -314,7 +314,7 @@
      "seed": 8,
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
-     "points": 86.6,
+     "points": 87.5,
      "proj": 125.07,
      "result": "",
      "players": [
@@ -416,8 +416,8 @@
        "nfl": "NYJ",
        "game": "8:56 - 1st @ Ari",
        "pre": false,
-       "stats": "-3 Rush Yds",
-       "pts": -0.3,
+       "stats": "-1 Rush Yds, 1 Rec, 2 Rec Yds",
+       "pts": 0.6,
        "proj": 8.94,
        "proj0": 10.18,
        "inj": ""
