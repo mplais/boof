@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T21:16:40.470Z",
+ "updated": "2026-12-20T21:18:57.717Z",
  "byes": [
   {
    "seed": 11,
@@ -26,7 +26,7 @@
      "seed": 7,
      "team": "OSHA Violation",
      "realName": "Tri",
-     "points": 72.1,
+     "points": 71.1,
      "proj": 106.56,
      "result": "",
      "players": [
@@ -37,8 +37,8 @@
        "nfl": "HOU",
        "game": "0:18 - 4th vs Jax",
        "pre": false,
-       "stats": "235 Pass Yds, 1 Pass TD, 1 Int, 15 Rush Yds, 1 Fum Lost",
-       "pts": 11.9,
+       "stats": "235 Pass Yds, 1 Pass TD, 2 Int, 15 Rush Yds, 1 Fum Lost",
+       "pts": 10.9,
        "proj": 11.91,
        "proj0": 18.15,
        "inj": ""
