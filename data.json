@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T18:30:53.157Z",
+ "updated": "2026-12-20T18:31:26.988Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 13.2,
-     "proj": 94.26,
+     "proj": 94.08,
      "result": "",
      "players": [
       {
@@ -78,7 +78,7 @@
        "pre": false,
        "stats": "1 Rec, 11 Rec Yds",
        "pts": 1.6,
-       "proj": 14.48,
+       "proj": 14.3,
        "proj0": 15.93,
        "inj": ""
       },
@@ -166,7 +166,7 @@
      "seed": 10,
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
-     "points": 20,
+     "points": 20.8,
      "proj": 107.14,
      "result": "",
      "players": [
@@ -255,8 +255,8 @@
        "nfl": "PIT",
        "game": "7:10 - 1st vs Bal",
        "pre": false,
-       "stats": "",
-       "pts": 0,
+       "stats": "1 Rec, 3 Rec Yds",
+       "pts": 0.8,
        "proj": 6.24,
        "proj0": 7.17,
        "inj": ""
@@ -315,7 +315,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 12.62,
-     "proj": 112.41,
+     "proj": 112.16,
      "result": "",
      "players": [
       {
@@ -327,7 +327,7 @@
        "pre": false,
        "stats": "23 Pass Yds",
        "pts": 0.92,
-       "proj": 18.13,
+       "proj": 17.88,
        "proj0": 21.28,
        "inj": ""
       },
@@ -454,8 +454,8 @@
      "seed": 9,
      "team": "draft capital god.plus",
      "realName": "Davis",
-     "points": 57.06,
-     "proj": 119.84,
+     "points": 57.26,
+     "proj": 119.37,
      "result": "",
      "players": [
       {
@@ -478,9 +478,9 @@
        "nfl": "CAR",
        "game": "5:28 - 1st vs Cin",
        "pre": false,
-       "stats": "7 Rush Yds",
-       "pts": 0.7,
-       "proj": 16.39,
+       "stats": "9 Rush Yds",
+       "pts": 0.9,
+       "proj": 16.26,
        "proj0": 18.65,
        "inj": ""
       },
@@ -493,7 +493,7 @@
        "pre": false,
        "stats": "3 Rush Yds",
        "pts": 0.3,
-       "proj": 13.63,
+       "proj": 13.43,
        "proj0": 16.48,
        "inj": ""
       },
@@ -506,7 +506,7 @@
        "pre": false,
        "stats": "2 Rec, 75 Rec Yds, 1 Rec TD",
        "pts": 14.5,
-       "proj": 25.73,
+       "proj": 25.64,
        "proj0": 13.35,
        "inj": ""
       },
@@ -545,7 +545,7 @@
        "pre": false,
        "stats": "1 Rec, 12 Rec Yds",
        "pts": 1.7,
-       "proj": 8.54,
+       "proj": 8.49,
        "proj0": 8.14,
        "inj": ""
       },
