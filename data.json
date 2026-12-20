@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T03:54:07.844Z",
+ "updated": "2026-12-20T03:58:16.317Z",
  "byes": [
   {
    "seed": 11,
@@ -279,7 +279,7 @@
        "pos": "K",
        "slot": "K",
        "nfl": "BUF",
-       "game": "11:14 - 4th vs Chi",
+       "game": "10:01 - 4th vs Chi",
        "pre": false,
        "stats": "1 PAT Made, 37 Total FG Yds",
        "pts": 4.7,
@@ -454,7 +454,7 @@
      "seed": 9,
      "team": "draft capital god.plus",
      "realName": "Davis",
-     "points": 27,
+     "points": 24.8,
      "proj": 114.67,
      "result": "",
      "players": [
@@ -515,10 +515,10 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "CHI",
-       "game": "11:14 - 4th @ Buf",
+       "game": "10:01 - 4th @ Buf",
        "pre": false,
-       "stats": "5 Rec, 98 Rec Yds",
-       "pts": 12.3,
+       "stats": "4 Rec, 81 Rec Yds",
+       "pts": 10.1,
        "proj": 14.51,
        "proj0": 11.79,
        "inj": ""
