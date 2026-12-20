@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T03:58:16.317Z",
+ "updated": "2026-12-20T03:58:59.597Z",
  "byes": [
   {
    "seed": 11,
@@ -167,7 +167,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 4.7,
-     "proj": 109.2,
+     "proj": 108.97,
      "result": "",
      "players": [
       {
@@ -283,7 +283,7 @@
        "pre": false,
        "stats": "1 PAT Made, 37 Total FG Yds",
        "pts": 4.7,
-       "proj": 6.51,
+       "proj": 6.28,
        "proj0": 9.69,
        "inj": ""
       },
@@ -454,8 +454,8 @@
      "seed": 9,
      "team": "draft capital god.plus",
      "realName": "Davis",
-     "points": 24.8,
-     "proj": 114.67,
+     "points": 27.4,
+     "proj": 112.19,
      "result": "",
      "players": [
       {
@@ -517,9 +517,9 @@
        "nfl": "CHI",
        "game": "10:01 - 4th @ Buf",
        "pre": false,
-       "stats": "4 Rec, 81 Rec Yds",
-       "pts": 10.1,
-       "proj": 14.51,
+       "stats": "5 Rec, 102 Rec Yds",
+       "pts": 12.7,
+       "proj": 12.03,
        "proj0": 11.79,
        "inj": ""
       },
