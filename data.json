@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T23:21:21.853Z",
+ "updated": "2026-12-20T23:22:08.793Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 93.7,
-     "proj": 112.17,
+     "proj": 111.91,
      "result": "",
      "players": [
       {
@@ -167,7 +167,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 68.16,
-     "proj": 96.06,
+     "proj": 95.94,
      "result": "",
      "players": [
       {
@@ -315,7 +315,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 99.8,
-     "proj": 118.58,
+     "proj": 118.38,
      "result": "",
      "players": [
       {
