@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T00:09:19.390Z",
+ "updated": "2026-12-20T00:14:21.667Z",
  "byes": [
   {
    "seed": 11,
@@ -152,7 +152,7 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "SEA",
-       "game": "14:32 - 4th @ Phi",
+       "game": "13:39 - 4th @ Phi",
        "pre": false,
        "stats": "3 Sack, 1 4 Down Stops, 3 TFL",
        "pts": 5,
@@ -455,7 +455,7 @@
      "team": "draft capital god.plus",
      "realName": "Davis",
      "points": 14.7,
-     "proj": 115.47,
+     "proj": 115.45,
      "result": "",
      "players": [
       {
@@ -554,11 +554,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "SEA",
-       "game": "14:32 - 4th @ Phi",
+       "game": "13:39 - 4th @ Phi",
        "pre": false,
        "stats": "60 Rush Yds, 1 Rec, 7 Rec Yds",
        "pts": 7.2,
-       "proj": 10.68,
+       "proj": 10.66,
        "proj0": 15.2,
        "inj": ""
       },
