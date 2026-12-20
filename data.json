@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T00:39:16.062Z",
+ "updated": "2026-12-20T00:44:09.293Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 7,
-     "proj": 108.34,
+     "proj": 108.33,
      "result": "",
      "players": [
       {
@@ -152,11 +152,11 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "SEA",
-       "game": "2:42 - 4th @ Phi",
+       "game": "2:00 - 4th @ Phi",
        "pre": false,
        "stats": "4 Sack, 2 4 Down Stops, 4 TFL",
        "pts": 7,
-       "proj": 7.05,
+       "proj": 7.04,
        "proj0": 11.22,
        "inj": ""
       }
@@ -554,11 +554,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "SEA",
-       "game": "2:42 - 4th @ Phi",
+       "game": "2:00 - 4th @ Phi",
        "pre": false,
        "stats": "60 Rush Yds, 1 Rec, 7 Rec Yds",
        "pts": 7.2,
-       "proj": 7.81,
+       "proj": 7.71,
        "proj0": 15.2,
        "inj": "O"
       },
