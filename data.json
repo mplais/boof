@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T00:59:04.351Z",
+ "updated": "2026-12-20T01:04:05.450Z",
  "byes": [
   {
    "seed": 11,
@@ -167,7 +167,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 112.46,
+     "proj": 112.45,
      "result": "",
      "players": [
       {
@@ -192,8 +192,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.76,
-       "proj0": 11.76,
+       "proj": 11.75,
+       "proj0": 11.75,
        "inj": ""
       },
       {
@@ -315,7 +315,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 120.56,
+     "proj": 120.52,
      "result": "",
      "players": [
       {
@@ -353,8 +353,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.09,
-       "proj0": 14.09,
+       "proj": 14.06,
+       "proj0": 14.06,
        "inj": ""
       },
       {
@@ -379,8 +379,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.71,
-       "proj0": 8.71,
+       "proj": 8.69,
+       "proj0": 8.69,
        "inj": ""
       },
       {
@@ -444,8 +444,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.98,
-       "proj0": 8.98,
+       "proj": 8.99,
+       "proj0": 8.99,
        "inj": ""
       }
      ]
