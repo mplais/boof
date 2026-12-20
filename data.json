@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T19:31:23.405Z",
+ "updated": "2026-12-20T19:33:22.506Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 14.1,
-     "proj": 78.28,
+     "proj": 78.22,
      "result": "",
      "players": [
       {
@@ -39,7 +39,7 @@
        "pre": false,
        "stats": "45 Pass Yds, 1 Int, 2 Rush Yds, 1 Fum Lost",
        "pts": -1,
-       "proj": 8.68,
+       "proj": 8.65,
        "proj0": 18.15,
        "inj": ""
       },
@@ -91,7 +91,7 @@
        "pre": false,
        "stats": "2 Rec, 10 Rec Yds",
        "pts": 2,
-       "proj": 5.65,
+       "proj": 5.64,
        "proj0": 6.84,
        "inj": ""
       },
@@ -117,7 +117,7 @@
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 3.35,
+       "proj": 3.34,
        "proj0": 6.7,
        "inj": ""
       },
@@ -143,7 +143,7 @@
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 5.28,
+       "proj": 5.27,
        "proj0": 9.9,
        "inj": ""
       },
@@ -167,7 +167,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 25.3,
-     "proj": 101.11,
+     "proj": 101.09,
      "result": "",
      "players": [
       {
@@ -218,7 +218,7 @@
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 6.68,
+       "proj": 6.67,
        "proj0": 12.53,
        "inj": ""
       },
@@ -244,7 +244,7 @@
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 4.24,
+       "proj": 4.23,
        "proj0": 7.96,
        "inj": ""
       },
@@ -315,7 +315,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 55.02,
-     "proj": 132.14,
+     "proj": 132.11,
      "result": "",
      "players": [
       {
@@ -340,7 +340,7 @@
        "pre": false,
        "stats": "13 Rush Yds, 1 Rec, 3 Rec Yds",
        "pts": 2.1,
-       "proj": 10,
+       "proj": 9.99,
        "proj0": 15.24,
        "inj": ""
       },
@@ -366,7 +366,7 @@
        "pre": false,
        "stats": "4 Rec, 51 Rec Yds",
        "pts": 7.1,
-       "proj": 12.56,
+       "proj": 12.54,
        "proj0": 10.91,
        "inj": ""
       },
@@ -455,7 +455,7 @@
      "team": "draft capital god.plus",
      "realName": "Davis",
      "points": 95.82,
-     "proj": 134.73,
+     "proj": 134.64,
      "result": "",
      "players": [
       {
@@ -467,7 +467,7 @@
        "pre": false,
        "stats": "128 Pass Yds, 1 Pass TD, 12 Rush Yds",
        "pts": 10.32,
-       "proj": 20.25,
+       "proj": 20.22,
        "proj0": 19.86,
        "inj": ""
       },
@@ -480,7 +480,7 @@
        "pre": false,
        "stats": "22 Rush Yds, 1 Rush TD, 1 Rec, 5 Rec Yds",
        "pts": 9.2,
-       "proj": 18.84,
+       "proj": 18.81,
        "proj0": 18.65,
        "inj": ""
       },
@@ -506,7 +506,7 @@
        "pre": false,
        "stats": "4 Rec, 155 Rec Yds, 2 Rec TD",
        "pts": 29.5,
-       "proj": 36.4,
+       "proj": 36.38,
        "proj0": 13.35,
        "inj": ""
       },
@@ -545,7 +545,7 @@
        "pre": false,
        "stats": "3 Rec, 22 Rec Yds",
        "pts": 3.7,
-       "proj": 7.9,
+       "proj": 7.89,
        "proj0": 8.14,
        "inj": ""
       },
