@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T17:46:42.316Z",
+ "updated": "2026-12-20T18:01:37.441Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 10.2,
-     "proj": 101.85,
+     "proj": 101.97,
      "result": "",
      "players": [
       {
@@ -39,8 +39,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.17,
-       "proj0": 18.17,
+       "proj": 18.15,
+       "proj0": 18.15,
        "inj": ""
       },
       {
@@ -91,8 +91,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 6.7,
-       "proj0": 6.7,
+       "proj": 6.84,
+       "proj0": 6.84,
        "inj": ""
       },
       {
@@ -167,7 +167,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 10.2,
-     "proj": 113.33,
+     "proj": 113.34,
      "result": "",
      "players": [
       {
@@ -192,8 +192,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.6,
-       "proj0": 11.6,
+       "proj": 11.58,
+       "proj0": 11.58,
        "inj": ""
       },
       {
@@ -218,8 +218,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.5,
-       "proj0": 12.5,
+       "proj": 12.53,
+       "proj0": 12.53,
        "inj": ""
       },
       {
@@ -315,7 +315,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 121.75,
+     "proj": 121.79,
      "result": "",
      "players": [
       {
@@ -379,8 +379,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.62,
-       "proj0": 8.62,
+       "proj": 8.66,
+       "proj0": 8.66,
        "inj": ""
       },
       {
