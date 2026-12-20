@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T01:28:55.795Z",
+ "updated": "2026-12-20T01:34:15.886Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 10.2,
-     "proj": 111.45,
+     "proj": 111.35,
      "result": "",
      "players": [
       {
@@ -78,8 +78,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 15.4,
-       "proj0": 15.4,
+       "proj": 15.34,
+       "proj0": 15.34,
        "inj": ""
       },
       {
@@ -130,8 +130,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.59,
-       "proj0": 10.59,
+       "proj": 10.55,
+       "proj0": 10.55,
        "inj": "Q"
       },
       {
@@ -167,7 +167,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 111.86,
+     "proj": 111.48,
      "result": "",
      "players": [
       {
@@ -279,12 +279,12 @@
        "pos": "K",
        "slot": "K",
        "nfl": "BUF",
-       "game": "11:20 - 1st vs Chi",
+       "game": "10:00 - 1st vs Chi",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 9.13,
-       "proj0": 9.73,
+       "proj": 8.75,
+       "proj0": 9.69,
        "inj": ""
       },
       {
@@ -315,7 +315,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 120.53,
+     "proj": 120.42,
      "result": "",
      "players": [
       {
@@ -327,8 +327,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 20.66,
-       "proj0": 20.66,
+       "proj": 20.55,
+       "proj0": 20.55,
        "inj": ""
       },
       {
@@ -455,7 +455,7 @@
      "team": "draft capital god.plus",
      "realName": "Davis",
      "points": 14.7,
-     "proj": 111.21,
+     "proj": 110.71,
      "result": "",
      "players": [
       {
@@ -493,8 +493,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.04,
-       "proj0": 16.04,
+       "proj": 15.99,
+       "proj0": 15.99,
        "inj": ""
       },
       {
@@ -515,12 +515,12 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "CHI",
-       "game": "11:20 - 1st @ Buf",
+       "game": "10:00 - 1st @ Buf",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 11.1,
-       "proj0": 11.82,
+       "proj": 10.65,
+       "proj0": 11.79,
        "inj": ""
       },
       {
