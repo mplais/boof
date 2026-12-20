@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T23:53:39.440Z",
+ "updated": "2026-12-20T23:54:46.558Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 101.4,
-     "proj": 114.78,
+     "proj": 113.72,
      "result": "",
      "players": [
       {
@@ -65,7 +65,7 @@
        "pre": false,
        "stats": "35 Rush Yds, 4 Rec, 86 Rec Yds, 1 Rec TD",
        "pts": 20.1,
-       "proj": 22.8,
+       "proj": 22.48,
        "proj0": 13.45,
        "inj": ""
       },
@@ -104,7 +104,7 @@
        "pre": false,
        "stats": "4 Rec, 82 Rec Yds",
        "pts": 10.2,
-       "proj": 12.45,
+       "proj": 11.71,
        "proj0": 12.56,
        "inj": ""
       },
@@ -166,8 +166,8 @@
      "seed": 10,
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
-     "points": 75.4,
-     "proj": 93.72,
+     "points": 75.88,
+     "proj": 93.79,
      "result": "",
      "players": [
       {
@@ -177,9 +177,9 @@
        "nfl": "LAR",
        "game": "10:54 - 4th vs Dal",
        "pre": false,
-       "stats": "160 Pass Yds, 1 Pass TD, -1 Rush Yds",
-       "pts": 10.3,
-       "proj": 12.99,
+       "stats": "172 Pass Yds, 1 Pass TD, -1 Rush Yds",
+       "pts": 10.78,
+       "proj": 12.98,
        "proj0": 18.35,
        "inj": ""
       },
@@ -231,7 +231,7 @@
        "pre": false,
        "stats": "1 Rec, 12 Rec Yds",
        "pts": 1.7,
-       "proj": 4.78,
+       "proj": 3.76,
        "proj0": 17.19,
        "inj": ""
       },
@@ -270,7 +270,7 @@
        "pre": false,
        "stats": "5 Rush Yds, 2 Rec, 10 Rec Yds, 1 Rec TD",
        "pts": 8.5,
-       "proj": 8.89,
+       "proj": 9.99,
        "proj0": 8.43,
        "inj": ""
       },
@@ -314,8 +314,8 @@
      "seed": 8,
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
-     "points": 114.4,
-     "proj": 127.43,
+     "points": 114.8,
+     "proj": 126.85,
      "result": "",
      "players": [
       {
@@ -405,7 +405,7 @@
        "pre": false,
        "stats": "4 Rec, 59 Rec Yds",
        "pts": 7.9,
-       "proj": 9.51,
+       "proj": 9.16,
        "proj0": 12.72,
        "inj": ""
       },
@@ -416,9 +416,9 @@
        "nfl": "NYJ",
        "game": "8:20 - 4th @ Ari",
        "pre": false,
-       "stats": "71 Rush Yds, 1 Rush TD, 3 Rec, 10 Rec Yds, 1 2PT",
-       "pts": 17.6,
-       "proj": 18.69,
+       "stats": "75 Rush Yds, 1 Rush TD, 3 Rec, 10 Rec Yds, 1 2PT",
+       "pts": 18,
+       "proj": 19.01,
        "proj0": 10.18,
        "inj": ""
       },
@@ -431,7 +431,7 @@
        "pre": false,
        "stats": "2 PAT Made",
        "pts": 2,
-       "proj": 3.68,
+       "proj": 3.13,
        "proj0": 9.38,
        "inj": ""
       },
