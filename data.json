@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-20T21:56:52.160Z",
+ "updated": "2026-12-20T21:58:32.368Z",
  "byes": [
   {
    "seed": 11,
@@ -495,7 +495,7 @@
        "pts": 17,
        "proj": 16.48,
        "proj0": 16.48,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "T. McMillan",
