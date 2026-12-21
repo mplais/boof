@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-21T04:21:31.572Z",
+ "updated": "2026-12-21T18:02:58.828Z",
  "byes": [
   {
    "seed": 11,
@@ -573,7 +573,7 @@
        "pts": 0,
        "proj": 0,
        "proj0": 0,
-       "inj": "NA"
+       "inj": ""
       },
       {
        "name": "Buccaneers",
