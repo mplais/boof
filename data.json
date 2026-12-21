@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-21T00:21:44.909Z",
+ "updated": "2026-12-21T00:26:22.278Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 103.1,
-     "proj": 112.83,
+     "proj": 111.62,
      "result": "",
      "players": [
       {
@@ -61,11 +61,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "LV",
-       "game": "1:56 - 4th vs Den",
+       "game": "0:29 - 4th vs Den",
        "pre": false,
        "stats": "39 Rush Yds, 4 Rec, 86 Rec Yds, 1 Rec TD",
        "pts": 20.5,
-       "proj": 20.74,
+       "proj": 20.59,
        "proj0": 13.45,
        "inj": ""
       },
@@ -100,7 +100,7 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "DAL",
-       "game": "End of 4th @ Lar",
+       "game": "Final (L) 23-30 @ Lar",
        "pre": false,
        "stats": "5 Rec, 90 Rec Yds",
        "pts": 11.5,
@@ -167,7 +167,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 81.5,
-     "proj": 111.25,
+     "proj": 93.71,
      "result": "",
      "players": [
       {
@@ -175,7 +175,7 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "LAR",
-       "game": "End of 4th vs Dal",
+       "game": "Final (W) 30-23 vs Dal",
        "pre": false,
        "stats": "180 Pass Yds, 2 Pass TD, -2 Rush Yds",
        "pts": 15,
@@ -227,7 +227,7 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "DAL",
-       "game": "End of 4th @ Lar",
+       "game": "Final (L) 23-30 @ Lar",
        "pre": false,
        "stats": "2 Rec, 21 Rec Yds",
        "pts": 3.1,
@@ -266,11 +266,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "LV",
-       "game": "1:56 - 4th vs Den",
+       "game": "0:29 - 4th vs Den",
        "pre": false,
        "stats": "5 Rush Yds, 2 Rec, 10 Rec Yds, 1 Rec TD",
        "pts": 8.5,
-       "proj": 8.65,
+       "proj": 8.55,
        "proj0": 8.43,
        "inj": ""
       },
@@ -315,7 +315,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 122.9,
-     "proj": 134.13,
+     "proj": 131.55,
      "result": "",
      "players": [
       {
@@ -427,7 +427,7 @@
        "pos": "K",
        "slot": "K",
        "nfl": "DAL",
-       "game": "End of 4th @ Lar",
+       "game": "Final (L) 23-30 @ Lar",
        "pre": false,
        "stats": "2 PAT Made, 48 Total FG Yds",
        "pts": 6.8,
