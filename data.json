@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-21T00:16:43.968Z",
+ "updated": "2026-12-21T00:21:44.909Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 103.1,
-     "proj": 112.56,
+     "proj": 112.83,
      "result": "",
      "players": [
       {
@@ -61,11 +61,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "LV",
-       "game": "3:17 - 4th vs Den",
+       "game": "1:56 - 4th vs Den",
        "pre": false,
        "stats": "39 Rush Yds, 4 Rec, 86 Rec Yds, 1 Rec TD",
        "pts": 20.5,
-       "proj": 21.11,
+       "proj": 20.74,
        "proj0": 13.45,
        "inj": ""
       },
@@ -100,11 +100,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "DAL",
-       "game": "2:00 - 4th @ Lar",
+       "game": "End of 4th @ Lar",
        "pre": false,
        "stats": "5 Rec, 90 Rec Yds",
        "pts": 11.5,
-       "proj": 11.92,
+       "proj": 12.56,
        "proj0": 12.56,
        "inj": ""
       },
@@ -166,8 +166,8 @@
      "seed": 10,
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
-     "points": 81.6,
-     "proj": 95.32,
+     "points": 81.5,
+     "proj": 111.25,
      "result": "",
      "players": [
       {
@@ -175,11 +175,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "LAR",
-       "game": "2:00 - 4th vs Dal",
+       "game": "End of 4th vs Dal",
        "pre": false,
-       "stats": "180 Pass Yds, 2 Pass TD, -1 Rush Yds",
-       "pts": 15.1,
-       "proj": 15.71,
+       "stats": "180 Pass Yds, 2 Pass TD, -2 Rush Yds",
+       "pts": 15,
+       "proj": 18.35,
        "proj0": 18.35,
        "inj": ""
       },
@@ -227,11 +227,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "DAL",
-       "game": "2:00 - 4th @ Lar",
+       "game": "End of 4th @ Lar",
        "pre": false,
        "stats": "2 Rec, 21 Rec Yds",
        "pts": 3.1,
-       "proj": 3.67,
+       "proj": 17.19,
        "proj0": 17.19,
        "inj": ""
       },
@@ -266,11 +266,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "LV",
-       "game": "3:17 - 4th vs Den",
+       "game": "1:56 - 4th vs Den",
        "pre": false,
        "stats": "5 Rush Yds, 2 Rec, 10 Rec Yds, 1 Rec TD",
        "pts": 8.5,
-       "proj": 8.88,
+       "proj": 8.65,
        "proj0": 8.43,
        "inj": ""
       },
@@ -315,7 +315,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 122.9,
-     "proj": 131.86,
+     "proj": 134.13,
      "result": "",
      "players": [
       {
@@ -427,11 +427,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "DAL",
-       "game": "2:00 - 4th @ Lar",
+       "game": "End of 4th @ Lar",
        "pre": false,
        "stats": "2 PAT Made, 48 Total FG Yds",
        "pts": 6.8,
-       "proj": 7.11,
+       "proj": 9.38,
        "proj0": 9.38,
        "inj": ""
       },
