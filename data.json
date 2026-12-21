@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-21T00:26:22.278Z",
+ "updated": "2026-12-21T00:31:28.290Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 103.1,
-     "proj": 111.62,
+     "proj": 111.54,
      "result": "",
      "players": [
       {
@@ -52,8 +52,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.43,
-       "proj0": 8.43,
+       "proj": 8.44,
+       "proj0": 8.44,
        "inj": ""
       },
       {
@@ -61,11 +61,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "LV",
-       "game": "0:29 - 4th vs Den",
+       "game": "Final (L) 30-31 vs Den",
        "pre": false,
        "stats": "39 Rush Yds, 4 Rec, 86 Rec Yds, 1 Rec TD",
        "pts": 20.5,
-       "proj": 20.59,
+       "proj": 13.45,
        "proj0": 13.45,
        "inj": ""
       },
@@ -167,7 +167,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 81.5,
-     "proj": 93.71,
+     "proj": 93.66,
      "result": "",
      "players": [
       {
@@ -266,11 +266,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "LV",
-       "game": "0:29 - 4th vs Den",
+       "game": "Final (L) 30-31 vs Den",
        "pre": false,
        "stats": "5 Rush Yds, 2 Rec, 10 Rec Yds, 1 Rec TD",
        "pts": 8.5,
-       "proj": 8.55,
+       "proj": 8.43,
        "proj0": 8.43,
        "inj": ""
       },
