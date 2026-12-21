@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-21T03:21:13.102Z",
+ "updated": "2026-12-21T03:26:12.479Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "OSHA Violation",
      "realName": "Tri",
      "points": 104,
-     "proj": 107,
+     "proj": 106.64,
      "result": "",
      "players": [
       {
@@ -48,11 +48,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "MIN",
-       "game": "6:17 - 3rd vs Det",
+       "game": "3:43 - 3rd vs Det",
        "pre": false,
        "stats": "9 Rush Yds",
        "pts": 0.9,
-       "proj": 3.9,
+       "proj": 3.54,
        "proj0": 8.46,
        "inj": ""
       },
