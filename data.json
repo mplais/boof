@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-22T04:22:37.738Z",
+ "updated": "2026-12-22T04:27:34.664Z",
  "byes": [
   {
    "seed": 11,
@@ -19,7 +19,7 @@
   {
    "week": 15,
    "game": 1,
-   "status": "Live",
+   "status": "Final",
    "kickoff": "",
    "sides": [
     {
@@ -28,7 +28,7 @@
      "realName": "Tri",
      "points": 106.4,
      "proj": 106.4,
-     "result": "",
+     "result": "W",
      "players": [
       {
        "name": "C. Stroud",
@@ -167,8 +167,8 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 95.9,
-     "proj": 95.92,
-     "result": "",
+     "proj": 95.9,
+     "result": "L",
      "players": [
       {
        "name": "M. Stafford",
@@ -188,11 +188,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "NE",
-       "game": "0:08 - 4th @ Kc",
+       "game": "Final (W) 23-20 @ Kc",
        "pre": false,
        "stats": "81 Rush Yds, 4 Rec, 43 Rec Yds",
        "pts": 14.4,
-       "proj": 14.42,
+       "proj": 12.51,
        "proj0": 12.51,
        "inj": ""
       },
@@ -307,7 +307,7 @@
   {
    "week": 15,
    "game": 2,
-   "status": "Live",
+   "status": "Final",
    "kickoff": "",
    "sides": [
     {
@@ -315,8 +315,8 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 124.6,
-     "proj": 124.61,
-     "result": "",
+     "proj": 124.6,
+     "result": "L",
      "players": [
       {
        "name": "J. Love",
@@ -375,11 +375,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "KC",
-       "game": "0:08 - 4th vs Ne",
+       "game": "Final (L) 20-23 vs Ne",
        "pre": false,
        "stats": "2 Rec, 7 Rec Yds",
        "pts": 1.7,
-       "proj": 1.71,
+       "proj": 8.3,
        "proj0": 8.3,
        "inj": ""
       },
@@ -456,7 +456,7 @@
      "realName": "Davis",
      "points": 136.58,
      "proj": 136.58,
-     "result": "",
+     "result": "W",
      "players": [
       {
        "name": "J. Daniels",
@@ -599,9 +599,9 @@
    "kickoff": "",
    "sides": [
     {
-     "seed": null,
-     "team": "Loser of 7/10",
-     "realName": "",
+     "seed": 10,
+     "team": "The Streets of Heliopolis",
+     "realName": "Noah",
      "points": null,
      "proj": null,
      "result": "",
@@ -625,9 +625,9 @@
    "kickoff": "",
    "sides": [
     {
-     "seed": null,
-     "team": "Loser of 8/9",
-     "realName": "",
+     "seed": 8,
+     "team": "Etienne Rice in Boston",
+     "realName": "Akash",
      "points": null,
      "proj": null,
      "result": "",
