@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-22T20:57:26.982Z",
+ "updated": "2026-12-22T22:02:56.344Z",
  "byes": [
   {
    "seed": 11,
@@ -301,22 +301,9 @@
        "inj": ""
       },
       {
-       "name": "T. Hockenson",
-       "pos": "TE",
-       "slot": "TE",
-       "nfl": "MIN",
-       "game": "Sat 5:00 PM vs Was",
-       "pre": true,
-       "stats": "",
-       "pts": 0,
-       "proj": 9.94,
-       "proj0": 9.94,
-       "inj": ""
-      },
-      {
        "name": "T. Warren",
        "pos": "TE",
-       "slot": "W/R/T",
+       "slot": "TE",
        "nfl": "IND",
        "game": "Sat 1:30 PM vs Cin",
        "pre": true,
@@ -325,6 +312,19 @@
        "proj": 9.35,
        "proj0": 9.35,
        "inj": ""
+      },
+      {
+       "name": "T. Hockenson",
+       "pos": "TE",
+       "slot": "W/R/T",
+       "nfl": "MIN",
+       "game": "Sat 5:00 PM vs Was",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 9.94,
+       "proj0": 9.94,
+       "inj": "Q"
       },
       {
        "name": "C. Little",
