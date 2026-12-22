@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-22T03:42:40.145Z",
+ "updated": "2026-12-22T03:47:38.716Z",
  "byes": [
   {
    "seed": 11,
@@ -167,7 +167,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 92.2,
-     "proj": 94.51,
+     "proj": 93.92,
      "result": "",
      "players": [
       {
@@ -188,11 +188,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "NE",
-       "game": "11:46 - 4th @ Kc",
+       "game": "8:14 - 4th @ Kc",
        "pre": false,
        "stats": "68 Rush Yds, 3 Rec, 24 Rec Yds",
        "pts": 10.7,
-       "proj": 13.01,
+       "proj": 12.42,
        "proj0": 12.51,
        "inj": ""
       },
@@ -315,7 +315,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 124.6,
-     "proj": 126.13,
+     "proj": 125.74,
      "result": "",
      "players": [
       {
@@ -375,11 +375,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "KC",
-       "game": "11:46 - 4th vs Ne",
+       "game": "8:14 - 4th vs Ne",
        "pre": false,
        "stats": "2 Rec, 7 Rec Yds",
        "pts": 1.7,
-       "proj": 3.23,
+       "proj": 2.84,
        "proj0": 8.3,
        "inj": ""
       },
