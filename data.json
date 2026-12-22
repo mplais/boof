@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 15,
- "updated": "2026-12-22T08:02:59.273Z",
+ "updated": "2026-12-22T10:02:27.199Z",
  "byes": [
   {
    "seed": 11,
@@ -603,7 +603,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 105.12,
+     "proj": 104.82,
      "result": "",
      "players": []
     },
@@ -612,7 +612,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 0,
-     "proj": 105.1,
+     "proj": 105.2,
      "result": "",
      "players": []
     }
@@ -629,7 +629,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 110.48,
+     "proj": 110.4,
      "result": "",
      "players": []
     },
@@ -638,7 +638,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 0,
-     "proj": 112.34,
+     "proj": 111.64,
      "result": "",
      "players": []
     }
