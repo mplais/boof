@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-23T00:03:38.553Z",
+ "updated": "2026-12-23T02:02:27.193Z",
  "byes": [
   {
    "seed": 11,
@@ -367,21 +367,21 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 121.46,
+     "proj": 100.21,
      "result": "",
      "players": [
       {
-       "name": "J. Love",
+       "name": "T. Lawrence",
        "pos": "QB",
        "slot": "QB",
-       "nfl": "GB",
-       "game": "Fri 10:00 AM @ Chi",
+       "nfl": "JAX",
+       "game": "Sun 5:20 PM @ Dal",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 21.25,
-       "proj0": 21.25,
-       "inj": ""
+       "proj": 0,
+       "proj0": 0,
+       "inj": "Q"
       },
       {
        "name": "J. Taylor",
