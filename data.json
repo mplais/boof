@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-22T22:02:56.344Z",
+ "updated": "2026-12-23T00:03:38.553Z",
  "byes": [
   {
    "seed": 11,
@@ -272,7 +272,7 @@
        "pts": 0,
        "proj": 11.9,
        "proj0": 11.9,
-       "inj": "Q"
+       "inj": ""
       },
       {
        "name": "J. Tyson",
@@ -420,7 +420,7 @@
        "pts": 0,
        "proj": 10.88,
        "proj0": 10.88,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "R. Rice",
