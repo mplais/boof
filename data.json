@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-23T19:44:53.826Z",
+ "updated": "2026-12-23T22:05:13.664Z",
  "byes": [
   {
    "seed": 11,
@@ -79,9 +79,22 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 78.47,
+     "proj": 103.92,
      "result": "",
      "players": [
+      {
+       "name": "B. Nix",
+       "pos": "QB",
+       "slot": "QB",
+       "nfl": "DEN",
+       "game": "Fri 1:30 PM vs Buf",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 17.65,
+       "proj0": 17.65,
+       "inj": ""
+      },
       {
        "name": "R. Stevenson",
        "pos": "RB",
@@ -93,7 +106,7 @@
        "pts": 0,
        "proj": 13.24,
        "proj0": 13.24,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "C. Skattebo",
@@ -187,16 +200,16 @@
        "inj": ""
       },
       {
-       "name": "Giants",
+       "name": "Dolphins",
        "pos": "DEF",
        "slot": "DEF",
-       "nfl": "NYG",
-       "game": "Mon 5:15 PM @ Det",
+       "nfl": "MIA",
+       "game": "Sun 10:00 AM vs Lac",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 5.44,
-       "proj0": 5.44,
+       "proj": null,
+       "proj0": null,
        "inj": ""
       }
      ]
@@ -206,7 +219,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 0,
-     "proj": 112.69,
+     "proj": 102.75,
      "result": "",
      "players": [
       {
@@ -288,22 +301,9 @@
        "inj": ""
       },
       {
-       "name": "T. Warren",
-       "pos": "TE",
-       "slot": "TE",
-       "nfl": "IND",
-       "game": "Sat 1:30 PM vs Cin",
-       "pre": true,
-       "stats": "",
-       "pts": 0,
-       "proj": 9.94,
-       "proj0": 9.94,
-       "inj": ""
-      },
-      {
        "name": "T. Hockenson",
        "pos": "TE",
-       "slot": "W/R/T",
+       "slot": "TE",
        "nfl": "MIN",
        "game": "Sat 5:00 PM vs Was",
        "pre": true,
@@ -312,6 +312,19 @@
        "proj": 10,
        "proj0": 10,
        "inj": "Q"
+      },
+      {
+       "name": "J. Johnson",
+       "pos": "TE",
+       "slot": "W/R/T",
+       "nfl": "NO",
+       "game": "Sun 10:00 AM vs Ari",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": null,
+       "proj0": null,
+       "inj": ""
       },
       {
        "name": "C. Little",
@@ -433,7 +446,7 @@
        "pts": 0,
        "proj": 9.63,
        "proj0": 9.63,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "T. McBride",
