@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-23T10:03:10.960Z",
+ "updated": "2026-12-23T14:03:36.941Z",
  "byes": [
   {
    "seed": 11,
@@ -347,7 +347,7 @@
    "week": 16,
    "game": 2,
    "status": "Upcoming",
-   "kickoff": "Thu 5:15 PM",
+   "kickoff": "Fri 1:30 PM",
    "sides": [
     {
      "seed": 8,
@@ -494,7 +494,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 0,
-     "proj": 109.22,
+     "proj": 91.93,
      "result": "",
      "players": [
       {
@@ -511,19 +511,6 @@
        "inj": ""
       },
       {
-       "name": "S. Barkley",
-       "pos": "RB",
-       "slot": "RB",
-       "nfl": "PHI",
-       "game": "Thu 5:15 PM vs Hou",
-       "pre": true,
-       "stats": "",
-       "pts": 0,
-       "proj": 9.23,
-       "proj0": 9.23,
-       "inj": "Q"
-      },
-      {
        "name": "R. Harvey",
        "pos": "RB",
        "slot": "RB",
@@ -535,6 +522,19 @@
        "proj": 6.47,
        "proj0": 9.4,
        "inj": ""
+      },
+      {
+       "name": "S. Perine",
+       "pos": "RB",
+       "slot": "RB",
+       "nfl": "CIN",
+       "game": "Sat 1:30 PM @ Ind",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": null,
+       "proj0": null,
+       "inj": "Q"
       },
       {
        "name": "J. Jefferson",
@@ -589,16 +589,16 @@
        "inj": ""
       },
       {
-       "name": "S. LaPorta",
-       "pos": "TE",
+       "name": "E. Ayomanor",
+       "pos": "WR",
        "slot": "W/R/T",
-       "nfl": "DET",
-       "game": "Mon 5:15 PM vs Nyg",
+       "nfl": "TEN",
+       "game": "Sun 1:05 PM @ Lv",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.06,
-       "proj0": 8.06,
+       "proj": null,
+       "proj0": null,
        "inj": ""
       },
       {
