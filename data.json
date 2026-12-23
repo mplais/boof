@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-23T02:02:27.193Z",
+ "updated": "2026-12-23T10:03:10.960Z",
  "byes": [
   {
    "seed": 11,
@@ -79,22 +79,9 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 113.76,
+     "proj": 82.9,
      "result": "",
      "players": [
-      {
-       "name": "M. Stafford",
-       "pos": "QB",
-       "slot": "QB",
-       "nfl": "LAR",
-       "game": "Fri 5:15 PM @ Sea",
-       "pre": true,
-       "stats": "",
-       "pts": 0,
-       "proj": 18.35,
-       "proj0": 18.35,
-       "inj": ""
-      },
       {
        "name": "R. Stevenson",
        "pos": "RB",
@@ -367,7 +354,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 100.21,
+     "proj": 91.15,
      "result": "",
      "players": [
       {
@@ -488,16 +475,16 @@
        "inj": ""
       },
       {
-       "name": "Commanders",
+       "name": "Chargers",
        "pos": "DEF",
        "slot": "DEF",
-       "nfl": "WAS",
-       "game": "Sat 5:00 PM @ Min",
+       "nfl": "LAC",
+       "game": "Sun 10:00 AM @ Mia",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.06,
-       "proj0": 9.06,
+       "proj": null,
+       "proj0": null,
        "inj": ""
       }
      ]
