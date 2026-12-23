@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-23T14:03:36.941Z",
+ "updated": "2026-12-23T16:02:48.916Z",
  "byes": [
   {
    "seed": 11,
@@ -206,7 +206,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 0,
-     "proj": 109.14,
+     "proj": 102.99,
      "result": "",
      "players": [
       {
@@ -327,16 +327,16 @@
        "inj": ""
       },
       {
-       "name": "Patriots",
+       "name": "Panthers",
        "pos": "DEF",
        "slot": "DEF",
-       "nfl": "NE",
-       "game": "Sun 10:00 AM @ Nyj",
+       "nfl": "CAR",
+       "game": "Sun 10:00 AM @ Pit",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 6.15,
-       "proj0": 6.15,
+       "proj": null,
+       "proj0": null,
        "inj": ""
       }
      ]
