@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-24T20:02:56.076Z",
+ "updated": "2026-12-24T22:02:56.335Z",
  "byes": [
   {
    "seed": 11,
@@ -420,7 +420,7 @@
        "pts": 0,
        "proj": 10.07,
        "proj0": 10.07,
-       "inj": "Q"
+       "inj": ""
       },
       {
        "name": "R. Rice",
@@ -547,7 +547,7 @@
        "pts": 0,
        "proj": 8.36,
        "proj0": 8.36,
-       "inj": "Q"
+       "inj": ""
       },
       {
        "name": "J. Jefferson",
