@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-24T06:22:31.511Z",
+ "updated": "2026-12-24T18:02:56.180Z",
  "byes": [
   {
    "seed": 11,
@@ -367,7 +367,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 122.12,
+     "proj": 123.44,
      "result": "",
      "players": [
       {
@@ -462,16 +462,16 @@
        "inj": ""
       },
       {
-       "name": "B. Allen",
+       "name": "T. Etienne Jr.",
        "pos": "RB",
        "slot": "W/R/T",
-       "nfl": "NYJ",
-       "game": "Sun 10:00 AM vs Ne",
+       "nfl": "NO",
+       "game": "Sun 10:00 AM vs Ari",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.62,
-       "proj0": 10.62,
+       "proj": 11.94,
+       "proj0": 11.94,
        "inj": ""
       },
       {
