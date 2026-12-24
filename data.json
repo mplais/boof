@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-23T22:05:13.664Z",
+ "updated": "2026-12-24T00:03:26.441Z",
  "byes": [
   {
    "seed": 11,
@@ -171,7 +171,7 @@
        "pts": 0,
        "proj": 6.41,
        "proj0": 6.41,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "T. Tucker",
@@ -285,7 +285,7 @@
        "pts": 0,
        "proj": 7.62,
        "proj0": 7.62,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "R. Virgil",
@@ -311,7 +311,7 @@
        "pts": 0,
        "proj": 10,
        "proj0": 10,
-       "inj": "Q"
+       "inj": ""
       },
       {
        "name": "J. Johnson",
