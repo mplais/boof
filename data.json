@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-25T21:03:08.331Z",
+ "updated": "2026-12-25T21:17:45.421Z",
  "byes": [
   {
    "seed": 11,
@@ -367,7 +367,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 123.62,
+     "proj": 123.6,
      "result": "",
      "players": [
       {
@@ -418,8 +418,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.17,
-       "proj0": 10.17,
+       "proj": 10.16,
+       "proj0": 10.16,
        "inj": ""
       },
       {
@@ -431,8 +431,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.24,
-       "proj0": 8.24,
+       "proj": 8.23,
+       "proj0": 8.23,
        "inj": ""
       },
       {
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 0,
-     "proj": 113.8,
+     "proj": 113.76,
      "result": "",
      "players": [
       {
@@ -519,8 +519,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.17,
-       "proj0": 19.17,
+       "proj": 19.16,
+       "proj0": 19.16,
        "inj": ""
       },
       {
@@ -571,8 +571,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.54,
-       "proj0": 11.54,
+       "proj": 11.52,
+       "proj0": 11.52,
        "inj": ""
       },
       {
@@ -584,8 +584,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.11,
-       "proj0": 8.11,
+       "proj": 8.1,
+       "proj0": 8.1,
        "inj": ""
       },
       {
