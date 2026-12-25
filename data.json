@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-25T01:02:31.248Z",
+ "updated": "2026-12-25T01:16:34.462Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 112.19,
+     "proj": 112.18,
      "result": "",
      "players": [
       {
@@ -130,8 +130,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.71,
-       "proj0": 11.71,
+       "proj": 11.7,
+       "proj0": 11.7,
        "inj": ""
       },
       {
