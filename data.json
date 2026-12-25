@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-25T21:58:17.675Z",
+ "updated": "2026-12-25T22:02:45.209Z",
  "byes": [
   {
    "seed": 11,
@@ -78,8 +78,8 @@
      "seed": 10,
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
-     "points": 4.68,
-     "proj": 101.65,
+     "points": 8.98,
+     "proj": 105.32,
      "result": "",
      "players": [
       {
@@ -87,11 +87,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "DEN",
-       "game": "5:58 - 1st vs Buf",
+       "game": "3:54 - 1st vs Buf",
        "pre": false,
        "stats": "47 Pass Yds",
        "pts": 1.88,
-       "proj": 16.72,
+       "proj": 16.32,
        "proj0": 17.72,
        "inj": ""
       },
@@ -191,11 +191,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "BUF",
-       "game": "5:58 - 1st @ Den",
+       "game": "3:54 - 1st @ Den",
        "pre": false,
-       "stats": "",
-       "pts": 0,
-       "proj": 8.29,
+       "stats": "43 Total FG Yds",
+       "pts": 4.3,
+       "proj": 12.36,
        "proj0": 9.89,
        "inj": ""
       },
@@ -367,7 +367,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 123.6,
+     "proj": 123.56,
      "result": "",
      "players": [
       {
@@ -392,8 +392,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.65,
-       "proj0": 14.65,
+       "proj": 14.64,
+       "proj0": 14.64,
        "inj": ""
       },
       {
@@ -405,8 +405,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 15.53,
-       "proj0": 15.53,
+       "proj": 15.5,
+       "proj0": 15.5,
        "inj": ""
       },
       {
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 5,
-     "proj": 115.35,
+     "proj": 114.89,
      "result": "",
      "players": [
       {
@@ -528,11 +528,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "DEN",
-       "game": "5:58 - 1st vs Buf",
+       "game": "3:54 - 1st vs Buf",
        "pre": false,
        "stats": "6 Rush Yds, 2 Rec, 34 Rec Yds",
        "pts": 5,
-       "proj": 12.89,
+       "proj": 12.68,
        "proj0": 9.43,
        "inj": ""
       },
@@ -545,8 +545,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.43,
-       "proj0": 8.43,
+       "proj": 8.44,
+       "proj0": 8.44,
        "inj": ""
       },
       {
@@ -567,11 +567,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "BUF",
-       "game": "5:58 - 1st @ Den",
+       "game": "3:54 - 1st @ Den",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 9.65,
+       "proj": 9.39,
        "proj0": 11.52,
        "inj": ""
       },
