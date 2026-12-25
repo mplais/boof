@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-25T23:28:05.141Z",
+ "updated": "2026-12-25T23:32:44.878Z",
  "byes": [
   {
    "seed": 11,
@@ -78,8 +78,8 @@
      "seed": 10,
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
-     "points": 15.1,
-     "proj": 101.04,
+     "points": 15.46,
+     "proj": 100.63,
      "result": "",
      "players": [
       {
@@ -87,11 +87,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "DEN",
-       "game": "11:30 - 3rd vs Buf",
+       "game": "10:44 - 3rd vs Buf",
        "pre": false,
-       "stats": "175 Pass Yds",
-       "pts": 7,
-       "proj": 14.78,
+       "stats": "184 Pass Yds",
+       "pts": 7.36,
+       "proj": 14.65,
        "proj0": 17.72,
        "inj": ""
       },
@@ -143,8 +143,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 17.64,
-       "proj0": 17.64,
+       "proj": 17.63,
+       "proj0": 17.63,
        "inj": ""
       },
       {
@@ -191,11 +191,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "BUF",
-       "game": "11:30 - 3rd @ Den",
+       "game": "10:44 - 3rd @ Den",
        "pre": false,
        "stats": "1 PAT Made, 43 Total FG Yds",
        "pts": 5.3,
-       "proj": 9.64,
+       "proj": 9.37,
        "proj0": 9.89,
        "inj": ""
       },
@@ -219,7 +219,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 5.9,
-     "proj": 103.66,
+     "proj": 103.69,
      "result": "",
      "players": [
       {
@@ -335,8 +335,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.56,
-       "proj0": 11.56,
+       "proj": 11.59,
+       "proj0": 11.59,
        "inj": ""
       },
       {
@@ -379,8 +379,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 20.76,
-       "proj0": 20.76,
+       "proj": 20.79,
+       "proj0": 20.79,
        "inj": ""
       },
       {
@@ -483,8 +483,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.46,
-       "proj0": 10.46,
+       "proj": 10.43,
+       "proj0": 10.43,
        "inj": ""
       },
       {
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 5.9,
-     "proj": 107.9,
+     "proj": 107.45,
      "result": "",
      "players": [
       {
@@ -528,11 +528,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "DEN",
-       "game": "11:30 - 3rd vs Buf",
+       "game": "10:44 - 3rd vs Buf",
        "pre": false,
        "stats": "18 Rush Yds, 2 Rec, 34 Rec Yds",
        "pts": 6.2,
-       "proj": 10.34,
+       "proj": 10.14,
        "proj0": 9.43,
        "inj": ""
       },
@@ -567,11 +567,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "BUF",
-       "game": "11:30 - 3rd @ Den",
+       "game": "10:44 - 3rd @ Den",
        "pre": false,
        "stats": "1 Rec, 12 Rec Yds, 1 Fum Lost",
        "pts": -0.3,
-       "proj": 4.76,
+       "proj": 4.51,
        "proj0": 11.52,
        "inj": ""
       },
