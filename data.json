@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-25T21:17:45.421Z",
+ "updated": "2026-12-25T21:32:55.298Z",
  "byes": [
   {
    "seed": 11,
@@ -219,7 +219,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 5.9,
-     "proj": 103.26,
+     "proj": 103.66,
      "result": "",
      "players": [
       {
@@ -231,8 +231,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.47,
-       "proj0": 19.47,
+       "proj": 19.85,
+       "proj0": 19.85,
        "inj": ""
       },
       {
@@ -257,8 +257,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.42,
-       "proj0": 11.42,
+       "proj": 11.44,
+       "proj0": 11.44,
        "inj": ""
       },
       {
