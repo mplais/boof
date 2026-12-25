@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-25T19:37:52.190Z",
+ "updated": "2026-12-25T20:33:40.658Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 2.8,
-     "proj": 104.21,
+     "proj": 104.24,
      "result": "",
      "players": [
       {
@@ -143,8 +143,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 17.63,
-       "proj0": 17.63,
+       "proj": 17.65,
+       "proj0": 17.65,
        "inj": ""
       },
       {
@@ -169,8 +169,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 6.41,
-       "proj0": 6.41,
+       "proj": 6.42,
+       "proj0": 6.42,
        "inj": "Q"
       },
       {
@@ -219,7 +219,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 5.9,
-     "proj": 103.27,
+     "proj": 103.23,
      "result": "",
      "players": [
       {
@@ -244,8 +244,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.68,
-       "proj0": 12.68,
+       "proj": 12.67,
+       "proj0": 12.67,
        "inj": ""
       },
       {
@@ -335,8 +335,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.59,
-       "proj0": 11.59,
+       "proj": 11.56,
+       "proj0": 11.56,
        "inj": ""
       },
       {
@@ -367,7 +367,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 123.64,
+     "proj": 123.66,
      "result": "",
      "players": [
       {
@@ -379,8 +379,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 20.79,
-       "proj0": 20.79,
+       "proj": 20.77,
+       "proj0": 20.77,
        "inj": ""
       },
       {
@@ -444,8 +444,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.62,
-       "proj0": 9.62,
+       "proj": 9.63,
+       "proj0": 9.63,
        "inj": ""
       },
       {
@@ -483,8 +483,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.43,
-       "proj0": 10.43,
+       "proj": 10.46,
+       "proj0": 10.46,
        "inj": ""
       },
       {
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 0,
-     "proj": 112.81,
+     "proj": 113.05,
      "result": "",
      "players": [
       {
@@ -519,8 +519,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.06,
-       "proj0": 19.06,
+       "proj": 19.24,
+       "proj0": 19.24,
        "inj": ""
       },
       {
@@ -584,8 +584,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.1,
-       "proj0": 8.1,
+       "proj": 8.11,
+       "proj0": 8.11,
        "inj": ""
       },
       {
@@ -610,8 +610,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.02,
-       "proj0": 10.02,
+       "proj": 10.07,
+       "proj0": 10.07,
        "inj": ""
       },
       {
