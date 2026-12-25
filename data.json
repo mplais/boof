@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-25T04:21:02.570Z",
+ "updated": "2026-12-25T06:04:12.500Z",
  "byes": [
   {
    "seed": 11,
@@ -219,7 +219,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 5.9,
-     "proj": 107.86,
+     "proj": 105.25,
      "result": "",
      "players": [
       {
@@ -314,16 +314,16 @@
        "inj": ""
       },
       {
-       "name": "T. Warren",
+       "name": "J. Johnson",
        "pos": "TE",
        "slot": "W/R/T",
-       "nfl": "IND",
-       "game": "Sat 1:30 PM vs Cin",
+       "nfl": "NO",
+       "game": "Sun 10:00 AM vs Ari",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.9,
-       "proj0": 9.9,
+       "proj": 7.29,
+       "proj0": 7.29,
        "inj": ""
       },
       {
