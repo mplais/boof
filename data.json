@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-25T01:31:37.432Z",
+ "updated": "2026-12-25T01:36:34.833Z",
  "byes": [
   {
    "seed": 11,
@@ -78,8 +78,8 @@
      "seed": 10,
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
-     "points": 0.8,
-     "proj": 111.41,
+     "points": 1.8,
+     "proj": 111.87,
      "result": "",
      "players": [
       {
@@ -126,11 +126,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "HOU",
-       "game": "7:07 - 1st @ Phi",
+       "game": "4:14 - 1st @ Phi",
        "pre": false,
-       "stats": "1 Rec, 3 Rec Yds",
-       "pts": 0.8,
-       "proj": 10.94,
+       "stats": "2 Rec, 8 Rec Yds",
+       "pts": 1.8,
+       "proj": 11.4,
        "proj0": 11.7,
        "inj": ""
       },
@@ -219,7 +219,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 0,
-     "proj": 109.49,
+     "proj": 108.95,
      "result": "",
      "players": [
       {
@@ -266,11 +266,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "PHI",
-       "game": "7:07 - 1st vs Hou",
+       "game": "4:14 - 1st vs Hou",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 10.18,
+       "proj": 9.64,
        "proj0": 11.75,
        "inj": ""
       },
