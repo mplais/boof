@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-25T19:33:02.901Z",
+ "updated": "2026-12-25T19:37:52.190Z",
  "byes": [
   {
    "seed": 11,
@@ -446,7 +446,7 @@
        "pts": 0,
        "proj": 9.62,
        "proj0": 9.62,
-       "inj": "Q"
+       "inj": ""
       },
       {
        "name": "T. McBride",
