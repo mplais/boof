@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-25T23:07:46.528Z",
+ "updated": "2026-12-25T23:12:42.383Z",
  "byes": [
   {
    "seed": 11,
@@ -87,7 +87,7 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "DEN",
-       "game": "0:06 - 2nd vs Buf",
+       "game": "Halftime vs Buf",
        "pre": false,
        "stats": "175 Pass Yds",
        "pts": 7,
@@ -191,7 +191,7 @@
        "pos": "K",
        "slot": "K",
        "nfl": "BUF",
-       "game": "0:06 - 2nd @ Den",
+       "game": "Halftime @ Den",
        "pre": false,
        "stats": "1 PAT Made, 43 Total FG Yds",
        "pts": 5.3,
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 6.2,
-     "proj": 109.49,
+     "proj": 109.47,
      "result": "",
      "players": [
       {
@@ -528,11 +528,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "DEN",
-       "game": "0:06 - 2nd vs Buf",
+       "game": "Halftime vs Buf",
        "pre": false,
        "stats": "18 Rush Yds, 2 Rec, 34 Rec Yds",
        "pts": 6.2,
-       "proj": 10.92,
+       "proj": 10.91,
        "proj0": 9.43,
        "inj": ""
       },
@@ -567,11 +567,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "BUF",
-       "game": "0:06 - 2nd @ Den",
+       "game": "Halftime @ Den",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 5.77,
+       "proj": 5.76,
        "proj0": 11.52,
        "inj": ""
       },
