@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-26T21:56:20.554Z",
+ "updated": "2026-12-26T22:01:33.361Z",
  "byes": [
   {
    "seed": 11,
@@ -219,7 +219,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 18.8,
-     "proj": 104.94,
+     "proj": 104.9,
      "result": "",
      "players": [
       {
@@ -244,8 +244,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.01,
-       "proj0": 13.01,
+       "proj": 12.97,
+       "proj0": 12.97,
        "inj": ""
       },
       {
@@ -309,8 +309,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.89,
-       "proj0": 9.89,
+       "proj": 9.87,
+       "proj0": 9.87,
        "inj": ""
       },
       {
@@ -348,8 +348,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.38,
-       "proj0": 9.38,
+       "proj": 9.4,
+       "proj0": 9.4,
        "inj": ""
       }
      ]
@@ -367,7 +367,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 8.1,
-     "proj": 129.09,
+     "proj": 128.4,
      "result": "",
      "players": [
       {
@@ -388,12 +388,12 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "IND",
-       "game": "4:09 - 1st vs Cin",
+       "game": "2:13 - 1st vs Cin",
        "pre": false,
        "stats": "21 Rush Yds, 1 Rush TD",
        "pts": 8.1,
-       "proj": 19.96,
-       "proj0": 14.48,
+       "proj": 19.31,
+       "proj0": 14.45,
        "inj": ""
       },
       {
@@ -405,8 +405,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 15.41,
-       "proj0": 15.41,
+       "proj": 15.39,
+       "proj0": 15.39,
        "inj": ""
       },
       {
@@ -418,8 +418,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.86,
-       "proj0": 9.86,
+       "proj": 9.84,
+       "proj0": 9.84,
        "inj": ""
       },
       {
@@ -506,8 +506,8 @@
      "seed": 11,
      "team": "Butt Blasters",
      "realName": "Devin",
-     "points": 29.1,
-     "proj": 125.74,
+     "points": 33.7,
+     "proj": 126.51,
      "result": "",
      "players": [
       {
@@ -541,12 +541,12 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "CIN",
-       "game": "4:09 - 1st @ Ind",
+       "game": "2:13 - 1st @ Ind",
        "pre": false,
-       "stats": "59 Rush Yds",
-       "pts": 5.9,
-       "proj": 17.96,
-       "proj0": 14.72,
+       "stats": "75 Rush Yds, 1 Rec, 25 Rec Yds",
+       "pts": 10.5,
+       "proj": 18.75,
+       "proj0": 14.5,
        "inj": ""
       },
       {
@@ -584,8 +584,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.5,
-       "proj0": 8.5,
+       "proj": 8.48,
+       "proj0": 8.48,
        "inj": ""
       },
       {
