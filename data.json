@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-26T00:17:52.407Z",
+ "updated": "2026-12-26T00:23:05.175Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 25.62,
-     "proj": 100.47,
+     "proj": 101.47,
      "result": "",
      "players": [
       {
@@ -87,7 +87,7 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "DEN",
-       "game": "3:44 - 4th vs Buf",
+       "game": "3:35 - 4th vs Buf",
        "pre": false,
        "stats": "263 Pass Yds, 1 Pass TD, 1 2PT",
        "pts": 16.52,
@@ -191,11 +191,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "BUF",
-       "game": "3:44 - 4th @ Den",
+       "game": "3:35 - 4th @ Den",
        "pre": false,
        "stats": "2 PAT Made, 43 Total FG Yds",
        "pts": 6.3,
-       "proj": 5.89,
+       "proj": 6.89,
        "proj0": 9.92,
        "inj": ""
       },
@@ -528,7 +528,7 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "DEN",
-       "game": "3:44 - 4th vs Buf",
+       "game": "3:35 - 4th vs Buf",
        "pre": false,
        "stats": "31 Rush Yds, 3 Rec, 31 Rec Yds",
        "pts": 7.7,
@@ -567,7 +567,7 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "BUF",
-       "game": "3:44 - 4th @ Den",
+       "game": "3:35 - 4th @ Den",
        "pre": false,
        "stats": "1 Rec, 12 Rec Yds, 1 Fum Lost",
        "pts": -0.3,
