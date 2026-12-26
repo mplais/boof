@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-26T08:02:39.481Z",
+ "updated": "2026-12-26T18:03:41.925Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 28.54,
-     "proj": 102.31,
+     "proj": 97.3,
      "result": "",
      "players": [
       {
@@ -161,17 +161,17 @@
        "inj": ""
       },
       {
-       "name": "P. Freiermuth",
+       "name": "B. Strange",
        "pos": "TE",
        "slot": "TE",
-       "nfl": "PIT",
-       "game": "Sun 10:00 AM vs Car",
+       "nfl": "JAX",
+       "game": "Sun 5:20 PM @ Dal",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 5.01,
-       "proj0": 5.01,
-       "inj": "Q"
+       "proj": null,
+       "proj0": null,
+       "inj": ""
       },
       {
        "name": "T. Tucker",
