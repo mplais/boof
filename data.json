@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-26T22:06:55.761Z",
+ "updated": "2026-12-26T22:11:34.780Z",
  "byes": [
   {
    "seed": 11,
@@ -367,7 +367,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 8.1,
-     "proj": 127.88,
+     "proj": 127.03,
      "result": "",
      "players": [
       {
@@ -388,11 +388,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "IND",
-       "game": "14:59 - 2nd vs Cin",
+       "game": "11:39 - 2nd vs Cin",
        "pre": false,
        "stats": "21 Rush Yds, 1 Rush TD",
        "pts": 8.1,
-       "proj": 18.79,
+       "proj": 17.94,
        "proj0": 14.45,
        "inj": ""
       },
@@ -506,8 +506,8 @@
      "seed": 11,
      "team": "Butt Blasters",
      "realName": "Devin",
-     "points": 34.7,
-     "proj": 129.89,
+     "points": 34.6,
+     "proj": 129.03,
      "result": "",
      "players": [
       {
@@ -541,11 +541,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "CIN",
-       "game": "14:59 - 2nd @ Ind",
+       "game": "11:39 - 2nd @ Ind",
        "pre": false,
-       "stats": "85 Rush Yds, 1 Rec, 25 Rec Yds",
-       "pts": 11.5,
-       "proj": 22.13,
+       "stats": "84 Rush Yds, 1 Rec, 25 Rec Yds",
+       "pts": 11.4,
+       "proj": 21.27,
        "proj0": 14.5,
        "inj": ""
       },
