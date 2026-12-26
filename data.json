@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-26T00:38:06.795Z",
+ "updated": "2026-12-26T00:43:00.827Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 25.74,
-     "proj": 100.65,
+     "proj": 100.6,
      "result": "",
      "players": [
       {
@@ -87,11 +87,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "DEN",
-       "game": "1:47 - 4th vs Buf",
+       "game": "1:30 - 4th vs Buf",
        "pre": false,
        "stats": "266 Pass Yds, 1 Pass TD, 1 2PT",
        "pts": 16.64,
-       "proj": 17.05,
+       "proj": 17.06,
        "proj0": 17.72,
        "inj": ""
       },
@@ -191,11 +191,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "BUF",
-       "game": "1:47 - 4th @ Den",
+       "game": "1:30 - 4th @ Den",
        "pre": false,
        "stats": "2 PAT Made, 43 Total FG Yds",
        "pts": 6.3,
-       "proj": 6.59,
+       "proj": 6.53,
        "proj0": 9.92,
        "inj": ""
       },
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 8.4,
-     "proj": 101.1,
+     "proj": 101.77,
      "result": "",
      "players": [
       {
@@ -528,11 +528,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "DEN",
-       "game": "1:47 - 4th vs Buf",
+       "game": "1:30 - 4th vs Buf",
        "pre": false,
        "stats": "33 Rush Yds, 4 Rec, 34 Rec Yds",
        "pts": 8.7,
-       "proj": 8.18,
+       "proj": 8.92,
        "proj0": 9.43,
        "inj": ""
       },
@@ -567,11 +567,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "BUF",
-       "game": "1:47 - 4th @ Den",
+       "game": "1:30 - 4th @ Den",
        "pre": false,
        "stats": "1 Rec, 12 Rec Yds, 1 Fum Lost",
        "pts": -0.3,
-       "proj": 0.04,
+       "proj": -0.03,
        "proj0": 11.52,
        "inj": ""
       },
