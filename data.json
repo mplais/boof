@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-26T00:23:05.175Z",
+ "updated": "2026-12-26T00:28:21.293Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 25.62,
-     "proj": 101.47,
+     "proj": 100.99,
      "result": "",
      "players": [
       {
@@ -87,11 +87,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "DEN",
-       "game": "3:35 - 4th vs Buf",
+       "game": "2:53 - 4th vs Buf",
        "pre": false,
        "stats": "263 Pass Yds, 1 Pass TD, 1 2PT",
        "pts": 16.52,
-       "proj": 17.58,
+       "proj": 17.27,
        "proj0": 17.72,
        "inj": ""
       },
@@ -191,11 +191,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "BUF",
-       "game": "3:35 - 4th @ Den",
+       "game": "2:53 - 4th @ Den",
        "pre": false,
        "stats": "2 PAT Made, 43 Total FG Yds",
        "pts": 6.3,
-       "proj": 6.89,
+       "proj": 6.72,
        "proj0": 9.92,
        "inj": ""
       },
@@ -506,8 +506,8 @@
      "seed": 11,
      "team": "Butt Blasters",
      "realName": "Devin",
-     "points": 7.4,
-     "proj": 101.51,
+     "points": 7.6,
+     "proj": 101.15,
      "result": "",
      "players": [
       {
@@ -528,11 +528,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "DEN",
-       "game": "3:35 - 4th vs Buf",
+       "game": "2:53 - 4th vs Buf",
        "pre": false,
-       "stats": "31 Rush Yds, 3 Rec, 31 Rec Yds",
-       "pts": 7.7,
-       "proj": 8.26,
+       "stats": "33 Rush Yds, 3 Rec, 31 Rec Yds",
+       "pts": 7.9,
+       "proj": 8.1,
        "proj0": 9.43,
        "inj": ""
       },
@@ -567,11 +567,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "BUF",
-       "game": "3:35 - 4th @ Den",
+       "game": "2:53 - 4th @ Den",
        "pre": false,
        "stats": "1 Rec, 12 Rec Yds, 1 Fum Lost",
        "pts": -0.3,
-       "proj": 0.39,
+       "proj": 0.19,
        "proj0": 11.52,
        "inj": ""
       },
