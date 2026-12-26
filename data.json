@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-26T04:02:43.190Z",
+ "updated": "2026-12-26T04:07:43.990Z",
  "byes": [
   {
    "seed": 11,
@@ -219,7 +219,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 18.8,
-     "proj": 105.49,
+     "proj": 105.31,
      "result": "",
      "players": [
       {
@@ -253,11 +253,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "SEA",
-       "game": "3:04 - 4th vs Lar",
+       "game": "2:05 - 4th vs Lar",
        "pre": false,
        "stats": "113 Rush Yds, 2 Rec, 6 Rec Yds",
        "pts": 12.9,
-       "proj": 13.48,
+       "proj": 13.3,
        "proj0": 11.39,
        "inj": ""
       },
