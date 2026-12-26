@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-26T03:32:33.063Z",
+ "updated": "2026-12-26T03:38:29.158Z",
  "byes": [
   {
    "seed": 11,
@@ -219,7 +219,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 18,
-     "proj": 106.62,
+     "proj": 106.59,
      "result": "",
      "players": [
       {
@@ -253,11 +253,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "SEA",
-       "game": "13:16 - 4th vs Lar",
+       "game": "13:08 - 4th vs Lar",
        "pre": false,
        "stats": "105 Rush Yds, 2 Rec, 6 Rec Yds",
        "pts": 12.1,
-       "proj": 14.62,
+       "proj": 14.59,
        "proj0": 11.39,
        "inj": ""
       },
@@ -573,7 +573,7 @@
        "pts": 12.5,
        "proj": 11.52,
        "proj0": 11.52,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "D. Metcalf",
