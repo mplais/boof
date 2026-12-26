@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-26T04:22:28.442Z",
+ "updated": "2026-12-26T08:02:39.481Z",
  "byes": [
   {
    "seed": 11,
@@ -367,7 +367,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 123.04,
+     "proj": 123.23,
      "result": "",
      "players": [
       {
@@ -423,19 +423,6 @@
        "inj": ""
       },
       {
-       "name": "R. Rice",
-       "pos": "WR",
-       "slot": "WR",
-       "nfl": "KC",
-       "game": "Sun 1:25 PM vs Sf",
-       "pre": true,
-       "stats": "",
-       "pts": 0,
-       "proj": 8.26,
-       "proj0": 8.26,
-       "inj": ""
-      },
-      {
        "name": "K. Concepcion Jr.",
        "pos": "WR",
        "slot": "WR",
@@ -446,6 +433,19 @@
        "pts": 0,
        "proj": 9.63,
        "proj0": 9.63,
+       "inj": ""
+      },
+      {
+       "name": "Q. Johnston",
+       "pos": "WR",
+       "slot": "WR",
+       "nfl": "LAC",
+       "game": "Sun 10:00 AM @ Mia",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 8.45,
+       "proj0": 8.45,
        "inj": ""
       },
       {
