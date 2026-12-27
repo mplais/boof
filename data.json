@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-27T22:08:05.794Z",
+ "updated": "2026-12-27T22:12:59.871Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 40.54,
-     "proj": 90.29,
+     "proj": 90.07,
      "result": "",
      "players": [
       {
@@ -178,11 +178,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "LV",
-       "game": "4:04 - 2nd vs Ten",
+       "game": "1:53 - 2nd vs Ten",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 5.1,
+       "proj": 4.88,
        "proj0": 9.18,
        "inj": ""
       },
@@ -218,8 +218,8 @@
      "seed": 12,
      "team": "Peanuts 🥜",
      "realName": "Alec",
-     "points": 76.6,
-     "proj": 101.58,
+     "points": 77.52,
+     "proj": 102.24,
      "result": "",
      "players": [
       {
@@ -227,11 +227,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "SF",
-       "game": "11:13 - 2nd @ Kc",
+       "game": "10:25 - 2nd @ Kc",
        "pre": false,
-       "stats": "70 Pass Yds, 1 Int",
-       "pts": 1.8,
-       "proj": 15.19,
+       "stats": "93 Pass Yds, 1 Int",
+       "pts": 2.72,
+       "proj": 15.85,
        "proj0": 19.49,
        "inj": ""
       },
@@ -506,8 +506,8 @@
      "seed": 11,
      "team": "Butt Blasters",
      "realName": "Devin",
-     "points": 93.66,
-     "proj": 132.66,
+     "points": 94.5,
+     "proj": 132.78,
      "result": "",
      "players": [
       {
@@ -515,11 +515,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "TEN",
-       "game": "4:04 - 2nd @ Lv",
+       "game": "1:53 - 2nd @ Lv",
        "pre": false,
-       "stats": "19 Pass Yds, 6 Rush Yds",
-       "pts": 1.36,
-       "proj": 12.09,
+       "stats": "35 Pass Yds, 8 Rush Yds",
+       "pts": 2.2,
+       "proj": 12.47,
        "proj0": 19.33,
        "inj": ""
       },
@@ -580,11 +580,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "TEN",
-       "game": "4:04 - 2nd @ Lv",
+       "game": "1:53 - 2nd @ Lv",
        "pre": false,
        "stats": "2 Rec, 17 Rec Yds",
        "pts": 2.7,
-       "proj": 8.88,
+       "proj": 8.62,
        "proj0": 11.14,
        "inj": ""
       },
