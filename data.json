@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-27T23:18:28.965Z",
+ "updated": "2026-12-27T23:23:43.430Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 41.84,
-     "proj": 88.92,
+     "proj": 88.79,
      "result": "",
      "players": [
       {
@@ -178,11 +178,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "LV",
-       "game": "0:54 - 3rd vs Ten",
+       "game": "15:00 - 4th vs Ten",
        "pre": false,
        "stats": "1 Rec, 8 Rec Yds",
        "pts": 1.3,
-       "proj": 3.73,
+       "proj": 3.6,
        "proj0": 9.18,
        "inj": ""
       },
@@ -218,8 +218,8 @@
      "seed": 12,
      "team": "Peanuts 🥜",
      "realName": "Alec",
-     "points": 78.96,
-     "proj": 96.45,
+     "points": 80.76,
+     "proj": 97.61,
      "result": "",
      "players": [
       {
@@ -227,11 +227,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "SF",
-       "game": "3:10 - 3rd @ Kc",
+       "game": "1:48 - 3rd @ Kc",
        "pre": false,
-       "stats": "119 Pass Yds, 1 Int, 4 Rush Yds",
-       "pts": 4.16,
-       "proj": 10.06,
+       "stats": "164 Pass Yds, 1 Int, 4 Rush Yds",
+       "pts": 5.96,
+       "proj": 11.22,
        "proj0": 19.49,
        "inj": ""
       },
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 97.48,
-     "proj": 127.61,
+     "proj": 127.19,
      "result": "",
      "players": [
       {
@@ -515,11 +515,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "TEN",
-       "game": "0:54 - 3rd @ Lv",
+       "game": "15:00 - 4th @ Lv",
        "pre": false,
        "stats": "92 Pass Yds, 15 Rush Yds",
        "pts": 5.18,
-       "proj": 10.28,
+       "proj": 10.01,
        "proj0": 19.33,
        "inj": ""
       },
@@ -580,11 +580,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "TEN",
-       "game": "0:54 - 3rd @ Lv",
+       "game": "15:00 - 4th @ Lv",
        "pre": false,
        "stats": "2 Rec, 17 Rec Yds",
        "pts": 2.7,
-       "proj": 5.64,
+       "proj": 5.49,
        "proj0": 11.14,
        "inj": ""
       },
