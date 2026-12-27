@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-27T00:40:52.619Z",
+ "updated": "2026-12-27T00:45:38.518Z",
  "byes": [
   {
    "seed": 11,
@@ -366,8 +366,8 @@
      "seed": 8,
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
-     "points": 19,
-     "proj": 127.9,
+     "points": 13,
+     "proj": 121.9,
      "result": "",
      "players": [
       {
@@ -390,8 +390,8 @@
        "nfl": "IND",
        "game": "Final (L) 23-41 vs Cin",
        "pre": false,
-       "stats": "62 Rush Yds, 1 Rush TD, 1 Rec, 3 Rec Yds",
-       "pts": 19,
+       "stats": "62 Rush Yds, 1 Rec, 3 Rec Yds",
+       "pts": 13,
        "proj": 14.45,
        "proj0": 14.45,
        "inj": ""
