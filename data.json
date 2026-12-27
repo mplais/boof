@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-27T02:15:48.835Z",
+ "updated": "2026-12-27T02:20:47.767Z",
  "byes": [
   {
    "seed": 11,
@@ -219,7 +219,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 18.8,
-     "proj": 100.15,
+     "proj": 100.11,
      "result": "",
      "players": [
       {
@@ -305,11 +305,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "MIN",
-       "game": "2:00 - 2nd vs Was",
+       "game": "1:43 - 2nd vs Was",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 5.26,
+       "proj": 5.22,
        "proj0": 9.87,
        "inj": ""
       },
@@ -367,7 +367,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 14.2,
-     "proj": 118.52,
+     "proj": 118.47,
      "result": "",
      "players": [
       {
@@ -414,11 +414,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "WAS",
-       "game": "2:00 - 2nd @ Min",
+       "game": "1:43 - 2nd @ Min",
        "pre": false,
        "stats": "1 Rec, 7 Rec Yds",
        "pts": 1.2,
-       "proj": 6.43,
+       "proj": 6.38,
        "proj0": 9.81,
        "inj": ""
       },
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 56.7,
-     "proj": 133.81,
+     "proj": 133.73,
      "result": "",
      "players": [
       {
@@ -554,11 +554,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "MIN",
-       "game": "2:00 - 2nd vs Was",
+       "game": "1:43 - 2nd vs Was",
        "pre": false,
        "stats": "2 Rec, 24 Rec Yds",
        "pts": 3.4,
-       "proj": 11.94,
+       "proj": 11.86,
        "proj0": 16.01,
        "inj": ""
       },
