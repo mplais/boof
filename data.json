@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-26T23:55:43.935Z",
+ "updated": "2026-12-27T00:01:13.320Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 28.54,
-     "proj": 104.48,
+     "proj": 104.41,
      "result": "",
      "players": [
       {
@@ -117,8 +117,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.83,
-       "proj0": 9.83,
+       "proj": 9.78,
+       "proj0": 9.78,
        "inj": ""
       },
       {
@@ -143,8 +143,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 17.63,
-       "proj0": 17.63,
+       "proj": 17.62,
+       "proj0": 17.62,
        "inj": ""
       },
       {
@@ -156,8 +156,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.18,
-       "proj0": 9.18,
+       "proj": 9.17,
+       "proj0": 9.17,
        "inj": ""
       },
       {
@@ -219,7 +219,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 18.8,
-     "proj": 104.9,
+     "proj": 104.77,
      "result": "",
      "players": [
       {
@@ -231,8 +231,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.48,
-       "proj0": 19.48,
+       "proj": 19.46,
+       "proj0": 19.46,
        "inj": ""
       },
       {
@@ -244,8 +244,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.97,
-       "proj0": 12.97,
+       "proj": 12.88,
+       "proj0": 12.88,
        "inj": ""
       },
       {
@@ -309,8 +309,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.87,
-       "proj0": 9.87,
+       "proj": 9.88,
+       "proj0": 9.88,
        "inj": ""
       },
       {
@@ -335,8 +335,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.59,
-       "proj0": 11.59,
+       "proj": 11.56,
+       "proj0": 11.56,
        "inj": ""
       },
       {
@@ -366,8 +366,8 @@
      "seed": 8,
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
-     "points": 18.5,
-     "proj": 131.23,
+     "points": 18.3,
+     "proj": 130.68,
      "result": "",
      "players": [
       {
@@ -379,8 +379,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 20.75,
-       "proj0": 20.75,
+       "proj": 20.71,
+       "proj0": 20.71,
        "inj": ""
       },
       {
@@ -388,11 +388,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "IND",
-       "game": "0:14 - 3rd vs Cin",
+       "game": "14:16 - 4th vs Cin",
        "pre": false,
-       "stats": "57 Rush Yds, 1 Rush TD, 1 Rec, 3 Rec Yds",
-       "pts": 18.5,
-       "proj": 22.14,
+       "stats": "55 Rush Yds, 1 Rush TD, 1 Rec, 3 Rec Yds",
+       "pts": 18.3,
+       "proj": 21.57,
        "proj0": 14.45,
        "inj": ""
       },
@@ -431,8 +431,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.72,
-       "proj0": 9.72,
+       "proj": 9.75,
+       "proj0": 9.75,
        "inj": ""
       },
       {
@@ -483,8 +483,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.43,
-       "proj0": 10.43,
+       "proj": 10.46,
+       "proj0": 10.46,
        "inj": ""
       },
       {
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 45.9,
-     "proj": 134.12,
+     "proj": 133.54,
      "result": "",
      "players": [
       {
@@ -541,11 +541,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "CIN",
-       "game": "0:14 - 3rd @ Ind",
+       "game": "14:16 - 4th @ Ind",
        "pre": false,
        "stats": "131 Rush Yds, 1 Rush TD, 2 Rec, 26 Rec Yds",
        "pts": 22.7,
-       "proj": 26.36,
+       "proj": 25.9,
        "proj0": 14.5,
        "inj": ""
       },
@@ -584,8 +584,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.48,
-       "proj0": 8.48,
+       "proj": 8.43,
+       "proj0": 8.43,
        "inj": ""
       },
       {
@@ -597,8 +597,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.24,
-       "proj0": 11.24,
+       "proj": 11.19,
+       "proj0": 11.19,
        "inj": ""
       },
       {
@@ -636,8 +636,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.2,
-       "proj0": 8.2,
+       "proj": 8.18,
+       "proj0": 8.18,
        "inj": ""
       }
      ]
