@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-27T03:55:49.775Z",
+ "updated": "2026-12-27T04:00:57.436Z",
  "byes": [
   {
    "seed": 11,
@@ -219,7 +219,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 25.2,
-     "proj": 101.58,
+     "proj": 101.55,
      "result": "",
      "players": [
       {
@@ -305,11 +305,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "MIN",
-       "game": "2:41 - 4th vs Was",
+       "game": "1:57 - 4th vs Was",
        "pre": false,
        "stats": "6 Rec, 54 Rec Yds, 1 Fum Lost",
        "pts": 6.4,
-       "proj": 6.73,
+       "proj": 6.7,
        "proj0": 9.87,
        "inj": ""
       },
@@ -367,7 +367,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 14.2,
-     "proj": 113.58,
+     "proj": 113.54,
      "result": "",
      "players": [
       {
@@ -414,11 +414,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "WAS",
-       "game": "2:41 - 4th @ Min",
+       "game": "1:57 - 4th @ Min",
        "pre": false,
        "stats": "1 Rec, 7 Rec Yds",
        "pts": 1.2,
-       "proj": 1.53,
+       "proj": 1.49,
        "proj0": 9.81,
        "inj": ""
       },
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 62.2,
-     "proj": 131.27,
+     "proj": 131.22,
      "result": "",
      "players": [
       {
@@ -554,11 +554,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "MIN",
-       "game": "2:41 - 4th vs Was",
+       "game": "1:57 - 4th vs Was",
        "pre": false,
        "stats": "6 Rec, 59 Rec Yds",
        "pts": 8.9,
-       "proj": 9.43,
+       "proj": 9.38,
        "proj0": 16.01,
        "inj": ""
       },
@@ -576,16 +576,16 @@
        "inj": "Q"
       },
       {
-       "name": "D. Metcalf",
+       "name": "E. Ayomanor",
        "pos": "WR",
        "slot": "WR",
-       "nfl": "PIT",
-       "game": "Sun 10:00 AM vs Car",
+       "nfl": "TEN",
+       "game": "Sun 1:05 PM @ Lv",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.43,
-       "proj0": 8.43,
+       "proj": 10.83,
+       "proj0": 10.83,
        "inj": ""
       },
       {
@@ -602,16 +602,16 @@
        "inj": ""
       },
       {
-       "name": "E. Ayomanor",
+       "name": "D. Metcalf",
        "pos": "WR",
        "slot": "W/R/T",
-       "nfl": "TEN",
-       "game": "Sun 1:05 PM @ Lv",
+       "nfl": "PIT",
+       "game": "Sun 10:00 AM vs Car",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.83,
-       "proj0": 10.83,
+       "proj": 8.43,
+       "proj0": 8.43,
        "inj": ""
       },
       {
