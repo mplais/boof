@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-27T22:18:10.748Z",
+ "updated": "2026-12-27T22:23:17.083Z",
  "byes": [
   {
    "seed": 11,
@@ -78,8 +78,8 @@
      "seed": 10,
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
-     "points": 40.54,
-     "proj": 89.85,
+     "points": 41.84,
+     "proj": 91.08,
      "result": "",
      "players": [
       {
@@ -178,11 +178,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "LV",
-       "game": "0:37 - 2nd vs Ten",
+       "game": "Halftime vs Ten",
        "pre": false,
-       "stats": "",
-       "pts": 0,
-       "proj": 4.66,
+       "stats": "1 Rec, 8 Rec Yds",
+       "pts": 1.3,
+       "proj": 5.89,
        "proj0": 9.18,
        "inj": ""
       },
@@ -219,7 +219,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 77.72,
-     "proj": 101.72,
+     "proj": 100.76,
      "result": "",
      "players": [
       {
@@ -227,11 +227,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "SF",
-       "game": "8:12 - 2nd @ Kc",
+       "game": "5:18 - 2nd @ Kc",
        "pre": false,
        "stats": "98 Pass Yds, 1 Int",
        "pts": 2.92,
-       "proj": 15.33,
+       "proj": 14.37,
        "proj0": 19.49,
        "inj": ""
       },
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 94.5,
-     "proj": 132.05,
+     "proj": 131.82,
      "result": "",
      "players": [
       {
@@ -515,11 +515,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "TEN",
-       "game": "0:37 - 2nd @ Lv",
+       "game": "Halftime @ Lv",
        "pre": false,
        "stats": "35 Pass Yds, 8 Rush Yds",
        "pts": 2.2,
-       "proj": 12.01,
+       "proj": 11.86,
        "proj0": 19.33,
        "inj": ""
       },
@@ -580,11 +580,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "TEN",
-       "game": "0:37 - 2nd @ Lv",
+       "game": "Halftime @ Lv",
        "pre": false,
        "stats": "2 Rec, 17 Rec Yds",
        "pts": 2.7,
-       "proj": 8.35,
+       "proj": 8.27,
        "proj0": 11.14,
        "inj": ""
       },
