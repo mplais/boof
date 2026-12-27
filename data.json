@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-27T00:25:55.964Z",
+ "updated": "2026-12-27T00:31:04.450Z",
  "byes": [
   {
    "seed": 11,
@@ -219,7 +219,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 18.8,
-     "proj": 104.78,
+     "proj": 104.76,
      "result": "",
      "players": [
       {
@@ -309,8 +309,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.89,
-       "proj0": 9.89,
+       "proj": 9.87,
+       "proj0": 9.87,
        "inj": ""
       },
       {
@@ -367,7 +367,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 19,
-     "proj": 129,
+     "proj": 128.77,
      "result": "",
      "players": [
       {
@@ -388,11 +388,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "IND",
-       "game": "5:58 - 4th vs Cin",
+       "game": "3:37 - 4th vs Cin",
        "pre": false,
        "stats": "62 Rush Yds, 1 Rush TD, 1 Rec, 3 Rec Yds",
        "pts": 19,
-       "proj": 20.08,
+       "proj": 19.87,
        "proj0": 14.45,
        "inj": ""
       },
@@ -418,8 +418,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.83,
-       "proj0": 9.83,
+       "proj": 9.81,
+       "proj0": 9.81,
        "inj": ""
       },
       {
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 53.3,
-     "proj": 139.14,
+     "proj": 138.74,
      "result": "",
      "players": [
       {
@@ -541,11 +541,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "CIN",
-       "game": "5:58 - 4th @ Ind",
+       "game": "3:37 - 4th @ Ind",
        "pre": false,
        "stats": "137 Rush Yds, 1 Rush TD, 3 Rec, 29 Rec Yds, 1 Rec TD",
        "pts": 30.1,
-       "proj": 31.36,
+       "proj": 30.97,
        "proj0": 14.5,
        "inj": ""
       },
@@ -558,8 +558,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.02,
-       "proj0": 16.02,
+       "proj": 16.01,
+       "proj0": 16.01,
        "inj": ""
       },
       {
