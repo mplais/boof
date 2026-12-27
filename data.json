@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-27T00:45:38.518Z",
+ "updated": "2026-12-27T01:05:59.012Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 28.54,
-     "proj": 104.62,
+     "proj": 104.63,
      "result": "",
      "players": [
       {
@@ -208,8 +208,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.05,
-       "proj0": 8.05,
+       "proj": 8.06,
+       "proj0": 8.06,
        "inj": ""
       }
      ]
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 53.3,
-     "proj": 137.87,
+     "proj": 137.88,
      "result": "",
      "players": [
       {
@@ -636,8 +636,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.18,
-       "proj0": 8.18,
+       "proj": 8.19,
+       "proj0": 8.19,
        "inj": ""
       }
      ]
