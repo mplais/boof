@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-27T23:23:43.430Z",
+ "updated": "2026-12-27T23:28:02.941Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 41.84,
-     "proj": 88.79,
+     "proj": 88.29,
      "result": "",
      "players": [
       {
@@ -178,11 +178,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "LV",
-       "game": "15:00 - 4th vs Ten",
+       "game": "11:44 - 4th vs Ten",
        "pre": false,
        "stats": "1 Rec, 8 Rec Yds",
        "pts": 1.3,
-       "proj": 3.6,
+       "proj": 3.1,
        "proj0": 9.18,
        "inj": ""
       },
@@ -218,8 +218,8 @@
      "seed": 12,
      "team": "Peanuts 🥜",
      "realName": "Alec",
-     "points": 80.76,
-     "proj": 97.61,
+     "points": 80.96,
+     "proj": 97.47,
      "result": "",
      "players": [
       {
@@ -227,11 +227,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "SF",
-       "game": "1:48 - 3rd @ Kc",
+       "game": "0:09 - 3rd @ Kc",
        "pre": false,
-       "stats": "164 Pass Yds, 1 Int, 4 Rush Yds",
-       "pts": 5.96,
-       "proj": 11.22,
+       "stats": "169 Pass Yds, 1 Int, 4 Rush Yds",
+       "pts": 6.16,
+       "proj": 11.08,
        "proj0": 19.49,
        "inj": ""
       },
@@ -506,8 +506,8 @@
      "seed": 11,
      "team": "Butt Blasters",
      "realName": "Devin",
-     "points": 97.48,
-     "proj": 127.19,
+     "points": 101.24,
+     "proj": 130.29,
      "result": "",
      "players": [
       {
@@ -515,11 +515,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "TEN",
-       "game": "15:00 - 4th @ Lv",
+       "game": "11:44 - 4th @ Lv",
        "pre": false,
-       "stats": "92 Pass Yds, 15 Rush Yds",
-       "pts": 5.18,
-       "proj": 10.01,
+       "stats": "136 Pass Yds, 15 Rush Yds",
+       "pts": 6.94,
+       "proj": 10.72,
        "proj0": 19.33,
        "inj": ""
       },
@@ -580,11 +580,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "TEN",
-       "game": "15:00 - 4th @ Lv",
+       "game": "11:44 - 4th @ Lv",
        "pre": false,
-       "stats": "2 Rec, 17 Rec Yds",
-       "pts": 2.7,
-       "proj": 5.49,
+       "stats": "3 Rec, 42 Rec Yds",
+       "pts": 5.7,
+       "proj": 7.88,
        "proj0": 11.14,
        "inj": ""
       },
