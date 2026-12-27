@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-27T21:18:26.491Z",
+ "updated": "2026-12-27T21:23:20.512Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 40.54,
-     "proj": 93.48,
+     "proj": 93.12,
      "result": "",
      "players": [
       {
@@ -178,11 +178,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "LV",
-       "game": "9:11 - 1st vs Ten",
+       "game": "7:26 - 1st vs Ten",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 8.29,
+       "proj": 7.93,
        "proj0": 9.18,
        "inj": ""
       },
@@ -367,7 +367,7 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 71.8,
-     "proj": 104.5,
+     "proj": 103.98,
      "result": "",
      "players": [
       {
@@ -427,11 +427,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "CLE",
-       "game": "7:34 - OT @ Bal",
+       "game": "3:31 - OT @ Bal",
        "pre": false,
        "stats": "3 Rec, 25 Rec Yds",
        "pts": 4,
-       "proj": 5.11,
+       "proj": 4.59,
        "proj0": 10.08,
        "inj": ""
       },
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 91.46,
-     "proj": 141.07,
+     "proj": 139.86,
      "result": "",
      "players": [
       {
@@ -515,11 +515,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "TEN",
-       "game": "9:11 - 1st @ Lv",
+       "game": "7:26 - 1st @ Lv",
        "pre": false,
        "stats": "4 Pass Yds",
        "pts": 0.16,
-       "proj": 17.62,
+       "proj": 16.85,
        "proj0": 19.33,
        "inj": ""
       },
@@ -580,11 +580,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "TEN",
-       "game": "9:11 - 1st @ Lv",
+       "game": "7:26 - 1st @ Lv",
        "pre": false,
        "stats": "1 Rec, 4 Rec Yds",
        "pts": 0.9,
-       "proj": 10.96,
+       "proj": 10.52,
        "proj0": 11.14,
        "inj": ""
       },
@@ -632,7 +632,7 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "CLE",
-       "game": "7:34 - OT @ Bal",
+       "game": "3:31 - OT @ Bal",
        "pre": false,
        "stats": "7 Sack, 1 Int, 1 Fum Rec, 1 TD, 12 TFL, 5 3 And Outs",
        "pts": 21.5,
