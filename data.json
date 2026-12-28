@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-28T04:38:18.756Z",
+ "updated": "2026-12-28T08:04:03.824Z",
  "byes": [
   {
    "seed": 11,
@@ -506,8 +506,8 @@
      "seed": 11,
      "team": "Butt Blasters",
      "realName": "Devin",
-     "points": 104.8,
-     "proj": 126.93,
+     "points": 105.3,
+     "proj": 127.43,
      "result": "",
      "players": [
       {
@@ -634,8 +634,8 @@
        "nfl": "CLE",
        "game": "Final (L) 20-23 @ Bal",
        "pre": false,
-       "stats": "7 Sack, 1 Int, 1 Fum Rec, 1 TD, 13 TFL, 5 3 And Outs",
-       "pts": 20.7,
+       "stats": "7 Sack, 1 Int, 1 Fum Rec, 1 TD, 13 TFL, 6 3 And Outs",
+       "pts": 21.2,
        "proj": 8.21,
        "proj0": 8.21,
        "inj": ""
