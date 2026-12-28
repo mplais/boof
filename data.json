@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-28T01:58:23.718Z",
+ "updated": "2026-12-28T02:03:14.469Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 54.74,
-     "proj": 92.61,
+     "proj": 91.8,
      "result": "",
      "players": [
       {
@@ -139,11 +139,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "DAL",
-       "game": "3:32 - 1st vs Jax",
+       "game": "1:36 - 1st vs Jax",
        "pre": false,
        "stats": "1 Rec, 8 Rec Yds",
        "pts": 1.3,
-       "proj": 15.75,
+       "proj": 15.33,
        "proj0": 18.06,
        "inj": ""
       },
@@ -152,11 +152,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "JAX",
-       "game": "3:32 - 1st @ Dal",
+       "game": "1:36 - 1st @ Dal",
        "pre": false,
        "stats": "2 Rec, 24 Rec Yds, 1 Rec TD",
        "pts": 9.4,
-       "proj": 16.82,
+       "proj": 16.6,
        "proj0": 9.27,
        "inj": ""
       },
@@ -165,11 +165,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "JAX",
-       "game": "3:32 - 1st @ Dal",
+       "game": "1:36 - 1st @ Dal",
        "pre": false,
        "stats": "5 Rush Yds, 1 Rec, 12 Rec Yds",
        "pts": 2.2,
-       "proj": 8.2,
+       "proj": 8.03,
        "proj0": 7.5,
        "inj": ""
       },
@@ -219,7 +219,7 @@
      "team": "Peanuts 🥜",
      "realName": "Alec",
      "points": 81.44,
-     "proj": 90.68,
+     "proj": 90.48,
      "result": "",
      "players": [
       {
@@ -331,11 +331,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "JAX",
-       "game": "3:32 - 1st @ Dal",
+       "game": "1:36 - 1st @ Dal",
        "pre": false,
        "stats": "2 PAT Made",
        "pts": 2,
-       "proj": 11.24,
+       "proj": 11.04,
        "proj0": 11.64,
        "inj": ""
       },
@@ -366,8 +366,8 @@
      "seed": 8,
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
-     "points": 78.44,
-     "proj": 103.88,
+     "points": 83.74,
+     "proj": 103.13,
      "result": "",
      "players": [
       {
@@ -375,11 +375,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "JAX",
-       "game": "3:32 - 1st @ Dal",
+       "game": "1:36 - 1st @ Dal",
        "pre": false,
        "stats": "61 Pass Yds, 1 Pass TD, 2 Rush Yds",
        "pts": 6.64,
-       "proj": 23.51,
+       "proj": 23.01,
        "proj0": 21.07,
        "inj": ""
       },
@@ -479,11 +479,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "DAL",
-       "game": "3:32 - 1st vs Jax",
+       "game": "1:36 - 1st vs Jax",
        "pre": false,
-       "stats": "",
-       "pts": 0,
-       "proj": 8.57,
+       "stats": "53 Total FG Yds",
+       "pts": 5.3,
+       "proj": 8.32,
        "proj0": 10.71,
        "inj": ""
       },
