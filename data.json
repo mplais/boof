@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-28T02:58:08.234Z",
+ "updated": "2026-12-28T03:03:00.142Z",
  "byes": [
   {
    "seed": 11,
@@ -78,7 +78,7 @@
      "seed": 10,
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
-     "points": 67.84,
+     "points": 67.94,
      "proj": 95.35,
      "result": "",
      "players": [
@@ -117,8 +117,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10,
-       "proj0": 10,
+       "proj": 9.99,
+       "proj0": 9.99,
        "inj": ""
       },
       {
@@ -139,11 +139,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "DAL",
-       "game": "0:10 - 2nd vs Jax",
+       "game": "Halftime vs Jax",
        "pre": false,
        "stats": "3 Rec, 65 Rec Yds",
        "pts": 8,
-       "proj": 17.08,
+       "proj": 17.03,
        "proj0": 18.06,
        "inj": ""
       },
@@ -152,11 +152,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "JAX",
-       "game": "0:10 - 2nd @ Dal",
+       "game": "Halftime @ Dal",
        "pre": false,
        "stats": "4 Rec, 41 Rec Yds, 1 Rec TD",
        "pts": 12.1,
-       "proj": 16.76,
+       "proj": 16.74,
        "proj0": 9.27,
        "inj": ""
       },
@@ -165,11 +165,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "JAX",
-       "game": "0:10 - 2nd @ Dal",
+       "game": "Halftime @ Dal",
        "pre": false,
-       "stats": "5 Rush Yds, 3 Rec, 39 Rec Yds",
-       "pts": 5.9,
-       "proj": 9.67,
+       "stats": "5 Rush Yds, 3 Rec, 40 Rec Yds",
+       "pts": 6,
+       "proj": 9.75,
        "proj0": 7.5,
        "inj": ""
       },
@@ -218,8 +218,8 @@
      "seed": 12,
      "team": "Peanuts 🥜",
      "realName": "Alec",
-     "points": 86.94,
-     "proj": 92.79,
+     "points": 91.94,
+     "proj": 97.76,
      "result": "",
      "players": [
       {
@@ -331,11 +331,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "JAX",
-       "game": "0:10 - 2nd @ Dal",
+       "game": "Halftime @ Dal",
        "pre": false,
-       "stats": "2 PAT Made, 55 Total FG Yds",
-       "pts": 7.5,
-       "proj": 13.35,
+       "stats": "2 PAT Made, 105 Total FG Yds",
+       "pts": 12.5,
+       "proj": 18.32,
        "proj0": 11.64,
        "inj": ""
       },
@@ -366,8 +366,8 @@
      "seed": 8,
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
-     "points": 87.66,
-     "proj": 103.64,
+     "points": 87.7,
+     "proj": 103.59,
      "result": "",
      "players": [
       {
@@ -375,11 +375,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "JAX",
-       "game": "0:10 - 2nd @ Dal",
+       "game": "Halftime @ Dal",
        "pre": false,
-       "stats": "109 Pass Yds, 1 Pass TD, 2 Rush Yds",
-       "pts": 8.56,
-       "proj": 19.16,
+       "stats": "110 Pass Yds, 1 Pass TD, 2 Rush Yds",
+       "pts": 8.6,
+       "proj": 19.14,
        "proj0": 21.07,
        "inj": ""
       },
@@ -479,11 +479,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "DAL",
-       "game": "0:10 - 2nd vs Jax",
+       "game": "Halftime vs Jax",
        "pre": false,
        "stats": "2 PAT Made, 53 Total FG Yds",
        "pts": 7.3,
-       "proj": 12.68,
+       "proj": 12.65,
        "proj0": 10.71,
        "inj": ""
       },
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 104.8,
-     "proj": 126.92,
+     "proj": 126.93,
      "result": "",
      "players": [
       {
@@ -597,8 +597,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.52,
-       "proj0": 11.52,
+       "proj": 11.51,
+       "proj0": 11.51,
        "inj": ""
       },
       {
@@ -623,8 +623,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.6,
-       "proj0": 10.6,
+       "proj": 10.62,
+       "proj0": 10.62,
        "inj": ""
       },
       {
