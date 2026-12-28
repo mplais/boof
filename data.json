@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-28T00:08:20.088Z",
+ "updated": "2026-12-28T00:13:46.439Z",
  "byes": [
   {
    "seed": 11,
@@ -218,8 +218,8 @@
      "seed": 12,
      "team": "Peanuts 🥜",
      "realName": "Alec",
-     "points": 81,
-     "proj": 93.71,
+     "points": 81.44,
+     "proj": 93.69,
      "result": "",
      "players": [
       {
@@ -227,11 +227,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "SF",
-       "game": "3:22 - 4th @ Kc",
+       "game": "1:56 - 4th @ Kc",
        "pre": false,
-       "stats": "195 Pass Yds, 2 Int, 4 Rush Yds",
-       "pts": 6.2,
-       "proj": 7.29,
+       "stats": "206 Pass Yds, 2 Int, 4 Rush Yds",
+       "pts": 6.64,
+       "proj": 7.27,
        "proj0": 19.49,
        "inj": ""
       },
