@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-29T01:32:20.145Z",
+ "updated": "2026-12-29T01:37:15.634Z",
  "byes": [
   {
    "seed": 11,
@@ -78,8 +78,8 @@
      "seed": 10,
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
-     "points": 70.74,
-     "proj": 79.41,
+     "points": 71.44,
+     "proj": 79.87,
      "result": "",
      "players": [
       {
@@ -113,11 +113,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "NYG",
-       "game": "7:12 - 1st @ Det",
+       "game": "5:46 - 1st @ Det",
        "pre": false,
-       "stats": "1 Rush Yds",
-       "pts": 0.1,
-       "proj": 8.77,
+       "stats": "8 Rush Yds",
+       "pts": 0.8,
+       "proj": 9.23,
        "proj0": 10.11,
        "inj": ""
       },
@@ -507,7 +507,7 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 105.3,
-     "proj": 124.34,
+     "proj": 123.83,
      "result": "",
      "players": [
       {
@@ -593,11 +593,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "NYG",
-       "game": "7:12 - 1st @ Det",
+       "game": "5:46 - 1st @ Det",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 9.85,
+       "proj": 9.59,
        "proj0": 11.49,
        "inj": ""
       },
@@ -619,11 +619,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "DET",
-       "game": "7:12 - 1st vs Nyg",
+       "game": "5:46 - 1st vs Nyg",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 9.19,
+       "proj": 8.94,
        "proj0": 10.71,
        "inj": ""
       },
