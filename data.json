@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-29T04:22:12.863Z",
+ "updated": "2026-12-29T04:27:15.073Z",
  "byes": [
   {
    "seed": 11,
@@ -71,7 +71,7 @@
   {
    "week": 16,
    "game": 1,
-   "status": "Live",
+   "status": "Final",
    "kickoff": "",
    "sides": [
     {
@@ -79,8 +79,8 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 73.94,
-     "proj": 73.95,
-     "result": "",
+     "proj": 73.94,
+     "result": "L",
      "players": [
       {
        "name": "B. Nix",
@@ -113,11 +113,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "NYG",
-       "game": "0:02 - 4th @ Det",
+       "game": "Final (L) 10-17 @ Det",
        "pre": false,
        "stats": "16 Rush Yds, 2 Rec, 7 Rec Yds",
        "pts": 3.3,
-       "proj": 3.31,
+       "proj": 10.11,
        "proj0": 10.11,
        "inj": ""
       },
@@ -220,7 +220,7 @@
      "realName": "Alec",
      "points": 98.34,
      "proj": 98.34,
-     "result": "",
+     "result": "W",
      "players": [
       {
        "name": "B. Purdy",
@@ -359,7 +359,7 @@
   {
    "week": 16,
    "game": 2,
-   "status": "Live",
+   "status": "Final",
    "kickoff": "",
    "sides": [
     {
@@ -368,7 +368,7 @@
      "realName": "Akash",
      "points": 94.74,
      "proj": 94.74,
-     "result": "",
+     "result": "L",
      "players": [
       {
        "name": "T. Lawrence",
@@ -507,8 +507,8 @@
      "team": "Butt Blasters",
      "realName": "Devin",
      "points": 130.1,
-     "proj": 130.12,
-     "result": "",
+     "proj": 130.1,
+     "result": "W",
      "players": [
       {
        "name": "C. Ward",
@@ -593,11 +593,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "NYG",
-       "game": "0:02 - 4th @ Det",
+       "game": "Final (L) 10-17 @ Det",
        "pre": false,
        "stats": "7 Rec, 96 Rec Yds, 1 Rec TD",
        "pts": 19.1,
-       "proj": 19.11,
+       "proj": 11.49,
        "proj0": 11.49,
        "inj": ""
       },
@@ -619,11 +619,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "DET",
-       "game": "0:02 - 4th vs Nyg",
+       "game": "Final (W) 17-10 vs Nyg",
        "pre": false,
        "stats": "2 PAT Made, 37 Total FG Yds",
        "pts": 5.7,
-       "proj": 5.71,
+       "proj": 10.71,
        "proj0": 10.71,
        "inj": ""
       },
@@ -651,18 +651,18 @@
    "kickoff": "",
    "sides": [
     {
-     "seed": null,
-     "team": "Loser of Wk 16 Game 1",
-     "realName": "",
+     "seed": 10,
+     "team": "The Streets of Heliopolis",
+     "realName": "Noah",
      "points": null,
      "proj": null,
      "result": "",
      "players": []
     },
     {
-     "seed": null,
-     "team": "Loser of Wk 16 Game 2",
-     "realName": "",
+     "seed": 8,
+     "team": "Etienne Rice in Boston",
+     "realName": "Akash",
      "points": null,
      "proj": null,
      "result": "",
