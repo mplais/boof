@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 17,
- "updated": "2026-12-30T20:03:00.512Z",
+ "updated": "2026-12-30T22:01:57.345Z",
  "byes": [
   {
    "seed": 11,
@@ -131,7 +131,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 101.84,
+     "proj": 102.68,
      "result": "",
      "players": [
       {
@@ -143,8 +143,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.13,
-       "proj0": 16.13,
+       "proj": 16.17,
+       "proj0": 16.17,
        "inj": ""
       },
       {
@@ -156,8 +156,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.26,
-       "proj0": 14.26,
+       "proj": 14.45,
+       "proj0": 14.45,
        "inj": "Q"
       },
       {
@@ -169,8 +169,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.84,
-       "proj0": 9.84,
+       "proj": 10.31,
+       "proj0": 10.31,
        "inj": ""
       },
       {
@@ -182,8 +182,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.56,
-       "proj0": 10.56,
+       "proj": 10.42,
+       "proj0": 10.42,
        "inj": ""
       },
       {
@@ -195,8 +195,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.38,
-       "proj0": 16.38,
+       "proj": 16.29,
+       "proj0": 16.29,
        "inj": "Q"
       },
       {
@@ -208,8 +208,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.48,
-       "proj0": 8.48,
+       "proj": 8.98,
+       "proj0": 8.98,
        "inj": ""
       },
       {
@@ -221,8 +221,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 6.75,
-       "proj0": 6.75,
+       "proj": 6.72,
+       "proj0": 6.72,
        "inj": ""
       },
       {
@@ -234,8 +234,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.71,
-       "proj0": 8.71,
+       "proj": 8.65,
+       "proj0": 8.65,
        "inj": ""
       },
       {
@@ -247,8 +247,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.73,
-       "proj0": 10.73,
+       "proj": 10.69,
+       "proj0": 10.69,
        "inj": ""
       }
      ]
