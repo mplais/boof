@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 17,
- "updated": "2026-12-30T10:03:12.078Z",
+ "updated": "2026-12-30T20:03:00.512Z",
  "byes": [
   {
    "seed": 11,
@@ -158,7 +158,7 @@
        "pts": 0,
        "proj": 14.26,
        "proj0": 14.26,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "C. Skattebo",
