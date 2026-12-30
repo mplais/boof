@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 16,
- "updated": "2026-12-29T18:02:48.940Z",
+ "updated": "2026-12-30T00:03:11.410Z",
  "byes": [
   {
    "seed": 11,
@@ -420,7 +420,7 @@
        "pts": 1.2,
        "proj": 9.84,
        "proj0": 9.84,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "K. Concepcion Jr.",
