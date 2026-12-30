@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 17,
- "updated": "2026-12-30T05:21:53.105Z",
+ "updated": "2026-12-30T10:03:12.078Z",
  "byes": [
   {
    "seed": 11,
@@ -131,7 +131,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 106.5,
+     "proj": 101.84,
      "result": "",
      "players": [
       {
@@ -249,19 +249,6 @@
        "pts": 0,
        "proj": 10.73,
        "proj0": 10.73,
-       "inj": ""
-      },
-      {
-       "name": "Dolphins",
-       "pos": "DEF",
-       "slot": "DEF",
-       "nfl": "MIA",
-       "game": "Sun 10:00 AM vs Buf",
-       "pre": true,
-       "stats": "",
-       "pts": 0,
-       "proj": 4.66,
-       "proj0": 4.66,
        "inj": ""
       }
      ]
