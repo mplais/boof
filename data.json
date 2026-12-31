@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 17,
- "updated": "2026-12-30T22:01:57.345Z",
+ "updated": "2026-12-31T18:03:18.922Z",
  "byes": [
   {
    "seed": 11,
@@ -258,9 +258,140 @@
      "team": "Etienne Rice in Boston",
      "realName": "Akash",
      "points": 0,
-     "proj": 0,
+     "proj": 116.71,
      "result": "",
-     "players": []
+     "players": [
+      {
+       "name": "T. Lawrence",
+       "pos": "QB",
+       "slot": "QB",
+       "nfl": "JAX",
+       "game": "Sat 1:30 PM vs Was",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 17.96,
+       "proj0": 17.96,
+       "inj": ""
+      },
+      {
+       "name": "J. Taylor",
+       "pos": "RB",
+       "slot": "RB",
+       "nfl": "IND",
+       "game": "Sun 10:00 AM @ Cle",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 12.05,
+       "proj0": 12.05,
+       "inj": ""
+      },
+      {
+       "name": "S. Tucker",
+       "pos": "RB",
+       "slot": "RB",
+       "nfl": "TB",
+       "game": "Sun 10:00 AM vs Lar",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 14.96,
+       "proj0": 14.96,
+       "inj": ""
+      },
+      {
+       "name": "K. Concepcion Jr.",
+       "pos": "WR",
+       "slot": "WR",
+       "nfl": "CLE",
+       "game": "Sun 10:00 AM vs Ind",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 10.08,
+       "proj0": 10.08,
+       "inj": ""
+      },
+      {
+       "name": "R. Rice",
+       "pos": "WR",
+       "slot": "WR",
+       "nfl": "KC",
+       "game": "Sat 5:00 PM @ Lac",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 9.75,
+       "proj0": 9.75,
+       "inj": ""
+      },
+      {
+       "name": "S. Diggs",
+       "pos": "WR",
+       "slot": "WR",
+       "nfl": "WAS",
+       "game": "Sat 1:30 PM @ Jax",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 10.01,
+       "proj0": 10.01,
+       "inj": "Q"
+      },
+      {
+       "name": "T. McBride",
+       "pos": "TE",
+       "slot": "TE",
+       "nfl": "ARI",
+       "game": "Sun 1:05 PM vs Lv",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 12.32,
+       "proj0": 12.32,
+       "inj": "Q"
+      },
+      {
+       "name": "T. Etienne Jr.",
+       "pos": "RB",
+       "slot": "W/R/T",
+       "nfl": "NO",
+       "game": "Sun 10:00 AM @ Atl",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 10.27,
+       "proj0": 10.27,
+       "inj": ""
+      },
+      {
+       "name": "B. Aubrey",
+       "pos": "K",
+       "slot": "K",
+       "nfl": "DAL",
+       "game": "Sun 10:00 AM vs Nyg",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 10.41,
+       "proj0": 10.41,
+       "inj": ""
+      },
+      {
+       "name": "Jaguars",
+       "pos": "DEF",
+       "slot": "DEF",
+       "nfl": "JAX",
+       "game": "Sat 1:30 PM vs Was",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 8.9,
+       "proj0": 8.9,
+       "inj": ""
+      }
+     ]
     }
    ]
   }
