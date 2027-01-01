@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 17,
- "updated": "2027-01-01T01:02:11.343Z",
+ "updated": "2027-01-01T02:35:25.535Z",
  "byes": [
   {
    "seed": 11,
@@ -131,7 +131,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 94.88,
+     "proj": 106.09,
      "result": "",
      "players": [
       {
@@ -182,8 +182,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.39,
-       "proj0": 10.39,
+       "proj": 10.38,
+       "proj0": 10.38,
        "inj": ""
       },
       {
@@ -249,6 +249,19 @@
        "pts": 0,
        "proj": 10.72,
        "proj0": 10.72,
+       "inj": ""
+      },
+      {
+       "name": "Bills",
+       "pos": "DEF",
+       "slot": "DEF",
+       "nfl": "BUF",
+       "game": "Sun 10:00 AM @ Mia",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 11.22,
+       "proj0": 11.22,
        "inj": ""
       }
      ]
