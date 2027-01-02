@@ -2,7 +2,7 @@
  "title": "B.O.O.F.",
  "league": "Legendary League",
  "week": 17,
- "updated": "2027-01-01T22:27:12.294Z",
+ "updated": "2027-01-02T18:02:30.758Z",
  "byes": [
   {
    "seed": 11,
@@ -131,7 +131,7 @@
      "team": "The Streets of Heliopolis",
      "realName": "Noah",
      "points": 0,
-     "proj": 98.55,
+     "proj": 106.57,
      "result": "",
      "players": [
       {
@@ -187,19 +187,6 @@
        "inj": ""
       },
       {
-       "name": "C. Lamb",
-       "pos": "WR",
-       "slot": "WR",
-       "nfl": "DAL",
-       "game": "Sun 10:00 AM vs Nyg",
-       "pre": true,
-       "stats": "",
-       "pts": 0,
-       "proj": 0.1,
-       "proj0": 0.1,
-       "inj": "D"
-      },
-      {
        "name": "J. Meyers",
        "pos": "WR",
        "slot": "WR",
@@ -210,6 +197,19 @@
        "pts": 0,
        "proj": 9.41,
        "proj0": 9.41,
+       "inj": ""
+      },
+      {
+       "name": "R. Flournoy",
+       "pos": "WR",
+       "slot": "WR",
+       "nfl": "DAL",
+       "game": "Sun 10:00 AM vs Nyg",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 9.17,
+       "proj0": 9.17,
        "inj": ""
       },
       {
@@ -226,17 +226,17 @@
        "inj": ""
       },
       {
-       "name": "T. Tucker",
-       "pos": "WR",
+       "name": "A. Estime",
+       "pos": "RB",
        "slot": "W/R/T",
-       "nfl": "LV",
-       "game": "Sun 1:05 PM @ Ari",
+       "nfl": "NO",
+       "game": "Sun 10:00 AM @ Atl",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.93,
-       "proj0": 8.93,
-       "inj": ""
+       "proj": 7.88,
+       "proj0": 7.88,
+       "inj": "Q"
       },
       {
        "name": "T. Bass",
